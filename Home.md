@@ -1,7 +1,7 @@
 
 ### Projektiympäristö 2016
 
-Ryhmään kuuluu Räisänen Sanna, Ellinoora Aurasmaa, Kalle Rantala, Jesse ja Ville.
+Ryhmään kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka ja Ville Koivurovi.
 Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi repositorioonsa/ wikiin.
 
 ![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
