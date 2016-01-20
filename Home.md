@@ -1,15 +1,14 @@
 
 ### Projektiympäristö 2016
 
-Ryhmään kuuluu Sanna Räisänen, Ellinoora Aurasmaa, KalleRantala, Jesse Valjakka ja Ville Koivurova.
-Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi repositorioonsa/ wikiin.
+Ryhmään kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka ja Ville Koivurova.
 
 ![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
 
 | Mitä | Kuka vastaa | Muuta | Huomiota | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Aikataulut](projektin-aikataulu) | HessuHopo | | | |
-| [Projektin tilannekatsaus](projektin-status) | MikkiHiiri | Valmiina  | | |
+| [Projektin tilannekatsaus](projektin-status) | MikkiHiiri | | | |
 | [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
 | [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
