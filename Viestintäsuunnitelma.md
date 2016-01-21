@@ -22,9 +22,9 @@ Tämä viestintäsuunnitelman tarkoituksena on määritellä X projektin yhteyde
 * Marko Rintamäki (NarsuMan)
 * Paavo Nelimarkka
   3.	Toimeksiantajan edustajat(aa, bb, cc):
-*Joku
+* Joku
   4.	Ulkopuoliset henkilöt (esim. laitoksen johtaja, asiantuntijat jne.):
-*Kuka
+* Kuka
 
 Tässä suunnitelmassa luodaan pohja projektiryhmän ja kolmen muun projektin sidosryhmän väliselle viestinnälle. 
 
