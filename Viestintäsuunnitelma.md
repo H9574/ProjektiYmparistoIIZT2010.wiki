@@ -11,7 +11,12 @@ Tämä viestintäsuunnitelman tarkoituksena on määritellä X projektin yhteyde
 #	Projektin osapuolet
 
 ## Projektin osapuolet voidaan jakaa viestinnän näkökulmasta neljään eri ryhmään:
-  1.	Projektiryhmän jäsenet (nn, yy, zz, ym)
+  1.	Ryhmän jäsenet:
+* Sanna Räisänen
+* Ellinoora Aurasmaa
+* Kalle Rantala
+* Ville Koivurova
+* Jesse Valjakka(nn, yy, zz, ym)
   2.	Projektin ohjaajat ([hh], jj, kk)
   3.	Toimeksiantajan edustajat (aa, bb, cc)
   4.	Ulkopuoliset henkilöt (esim. laitoksen johtaja, asiantuntijat jne.)
