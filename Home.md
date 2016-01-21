@@ -1,6 +1,6 @@
 
 ### Projektiympäristö 2016
-## Ryhmä Anarkianeuvosto #(eli ryhmä H)
+## Ryhmä Anarkianeuvosto (eli ryhmä H)
 
 Ryhmään Anarkianeuvosto kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka ja Ville Koivurova.
 
