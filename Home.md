@@ -13,7 +13,7 @@ Ryhmään kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valj
 | [Projektiryhmän esittely](projektiryhman-esittely) | | | | |
 | [Aikataulu & resurssointi](GANT kaavio) | Ville | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | | | | |
-| [Viestintäsuunnitelma](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/viestintasuunnitelma.md) | | | | |
+| [Viestintäsuunnitelma](Viestintäsuunnitelma) | | | | |
 | [Projektin riskit](https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Riskienhallintasuunnitelma) | | | | |
 | [Projektisopimus](Projektisopimukset) | | | | |
 | [Vaatimusmääritelmä](Vaatimusmäärittely) | | | | |
