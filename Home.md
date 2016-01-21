@@ -1,7 +1,7 @@
 
 ### Projektiympäristö 2016
 
-Ryhmään kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka ja Ville Koivurova.
+Ryhmään Anarkianeuvosto kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka ja Ville Koivurova.
 
 ![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
 
