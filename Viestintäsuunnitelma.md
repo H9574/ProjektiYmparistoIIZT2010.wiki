@@ -18,6 +18,9 @@ Tämä viestintäsuunnitelman tarkoituksena on määritellä X projektin yhteyde
 * Ville Koivurova
 * Jesse Valjakka(nn, yy, zz, ym)
   2.	Projektin ohjaajat ([hh], jj, kk)
+* Matti Mieskolainen
+* Marko Rintamäki (NarsuMan)
+* Paavo Nelimarkka
   3.	Toimeksiantajan edustajat (aa, bb, cc)
   4.	Ulkopuoliset henkilöt (esim. laitoksen johtaja, asiantuntijat jne.)
 Tässä suunnitelmassa luodaan pohja projektiryhmän ja kolmen muun projektin sidosryhmän väliselle viestinnälle. 
