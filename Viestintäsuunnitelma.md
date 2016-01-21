@@ -30,7 +30,7 @@ Tässä suunnitelmassa luodaan pohja projektiryhmän ja kolmen muun projektin si
 
 #	Yleiset viestintäkanavat
 
-NappulanTunnistusPeli projektilla on käytettävissään viestintää varten: puhelin, sähköposti, whatsup, Trello sekä luonnollisesti erilaiset kirjallisen ja verbaalisen viestinnän muodot. 
+Anarkianeuvosto (ryhmä H) on käytettävissään viestintää varten: puhelin, sähköposti, whatsup, Trello sekä luonnollisesti erilaiset kirjallisen ja verbaalisen viestinnän muodot. 
 # Kirjallisessa viestinnässä käytettävät mallit
 Projektiin liittyvässä kirjallisessa viestinnässä käytetään Yrityksen viestintä –kirjassa (Kortetniemi, 1997) esitettyjä asiakirjamalleja / JAMKin raportointiohjetta / jotain muuta (mitä?). Dokumenttien elektroninen tallennusmuoto määritellään tarkemmin erityisessä dokumentointisuunnitelmassa. 
 #	Sisäinen viestintä
