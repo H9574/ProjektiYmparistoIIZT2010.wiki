@@ -22,15 +22,15 @@ Tämä viestintäsuunnitelman tarkoituksena on määritellä X projektin yhteyde
 * Marko Rintamäki (NarsuMan)
 * Paavo Nelimarkka
   3.	Toimeksiantajan edustajat(aa, bb, cc):
-*
+*Joku
   4.	Ulkopuoliset henkilöt (esim. laitoksen johtaja, asiantuntijat jne.):
-*
+*Kuka
 
 Tässä suunnitelmassa luodaan pohja projektiryhmän ja kolmen muun projektin sidosryhmän väliselle viestinnälle. 
 
 #	Yleiset viestintäkanavat
 
-X projektilla on käytettävissään viestintää varten: puhelin, telefax, sähköposti, LN tietokannat, posti, sisäinen posti, www, ilmoitustaulu sekä luonnollisesti erilaiset kirjallisen ja verbaalisen viestinnän muodot. 
+NappulanTunnistusPeli projektilla on käytettävissään viestintää varten: puhelin, sähköposti, whatsup, Trello sekä luonnollisesti erilaiset kirjallisen ja verbaalisen viestinnän muodot. 
 # Kirjallisessa viestinnässä käytettävät mallit
 Projektiin liittyvässä kirjallisessa viestinnässä käytetään Yrityksen viestintä –kirjassa (Kortetniemi, 1997) esitettyjä asiakirjamalleja / JAMKin raportointiohjetta / jotain muuta (mitä?). Dokumenttien elektroninen tallennusmuoto määritellään tarkemmin erityisessä dokumentointisuunnitelmassa. 
 #	Sisäinen viestintä
