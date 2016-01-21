@@ -7,7 +7,7 @@ Ryhmään kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valj
 
 | Mitä | Kuka vastaa | Muuta | Huomiota | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Aikataulut](projektin-aikataulu) | HessuHopo | | | |
+| [Aikataulut](projektin-aikataulu) | Sanna | | | |
 | [Projektin tilannekatsaus](projektin-status) | Sanna, Jesse | | | |
 | [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
