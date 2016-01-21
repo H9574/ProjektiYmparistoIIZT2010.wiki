@@ -15,7 +15,7 @@ Ryhmään kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valj
 | [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
 | [Viestintäsuunnitelma](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/viestintasuunnitelma.md) | | | | |
 | [Projektin riskit](https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Riskienhallintasuunnitelma) | | | | |
-| [Projektisopimus](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/projektisopimuksen-pohja.md) | | | | |
+| [Projektisopimus](Projektisopimukset) | | | | |
 | [Vaatimusmääritelmä](Vaatimusmäärittely) | | | | |
 | [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
 | [Käyttöohjeet & dokumentaatio](installation-guide) |Ellinoora | | | |
