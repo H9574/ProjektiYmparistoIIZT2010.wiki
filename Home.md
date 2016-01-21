@@ -11,7 +11,7 @@ Ryhmään kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valj
 | [Projektin tilannekatsaus](projektin-status) | Sanna, Jesse | | | |
 | [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
-| [Aikataulu & resurssointi](GANT kaavio) | HessuHopo | | | |
+| [Aikataulu & resurssointi](GANT kaavio) | Ville | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
 | [Viestintäsuunnitelma](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/viestintasuunnitelma.md) | | | | |
 | [Projektin riskit](https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Riskienhallintasuunnitelma) | | | | |
