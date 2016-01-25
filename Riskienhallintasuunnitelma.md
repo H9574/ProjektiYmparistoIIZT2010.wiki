@@ -5,7 +5,7 @@
 | RIS03 | Jonkun kehitysympäristö leviää käsiin | V2 | Kaikki | Kukaan ei viskaa kehitysympäristöään kuudennesta kerroksesta ilman muiden suostumusta. Kirjallinen lupa pyydettävä projektipäälliköltä |
 | RIS04 | Joku katoaa (Ville) | V1 | Ville, Sanna | Metsästetään käsiin keinoja kaihtamatta. (puhelin, irc, pulina) |
 | RIS05 | Joku rikkoo tietokannan | V2 | Jesse + apu | Pyritään ennalta ehkäisyyn. Jos tapahtuu niin itketään |
-| RIS06 | Joku rikkoo koodikannan | V2 | Ville |  |
+| RIS06 | Joku rikkoo koodikannan | V2 | Ville | Laitetaan uudestaan pystyyn  |
 | RIS07 | Asiakas katoaa | V5 | Kurssin vetäjät | Laskutetaan silti |
 | RIS08 | Asiakas muuttaa vaatimuksiaan kesken projektin | V3 | Kaikki | Yritetään neuvottelua, jos ei onnistu laskutetaan tuplana ja aloitetaan niin kaukaa kuin tarvitsee paniikissa ja kyrsiintyneenä. |
 | RISXX | | | | |
