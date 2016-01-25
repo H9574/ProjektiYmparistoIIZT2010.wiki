@@ -4,7 +4,7 @@
 
 Ryhmään Anarkianeuvosto kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka ja Ville Koivurova.
 
-<---! ![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png) --->
+![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
 
 | Mitä | Kuka vastaa | Muuta | Huomiota | 
 |:----:|:----:|:-----:|:-----:|:-----:|
