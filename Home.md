@@ -12,7 +12,7 @@ Ryhmään Anarkianeuvosto kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Ran
 | [Projektin tilannekatsaus](projektin-status) | Sanna, Jesse | | | |
 | [Tyoajan seuranta](tyoajan-seuranta) | Kaikki | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | | | | |
-| [Aikataulu & resurssointi](GANTT-kaavio) | Ville | | | |
+| [Aikataulu & resurssointi](GANTT kaavio) | Ville | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | | | | |
 | [Viestintäsuunnitelma](Viestintäsuunnitelma) | | | | |
 | [Projektin riskit](https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Riskienhallintasuunnitelma) | | | | |
