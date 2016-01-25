@@ -11,7 +11,7 @@ Ryhmään Anarkianeuvosto kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Ran
 | [Aikataulut](projektin-aikataulu) | Sanna | | | |
 | [Projektin tilannekatsaus](projektin-status) | Sanna, Jesse | | | |
 | [Tyoajan seuranta](tyoajan-seuranta) | Kaikki | | | |
-| [Projektiryhmän esittely](Keitä-me-olemme-ja-mitä-me-teemme?) | | | | |
+| [Projektiryhmän esittely](Keitä-me-olemme-ja-mitä-me-teemme) | | | | |
 | [Aikataulu & resurssointi](GANTT-kaavio) | Ville | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | | | | |
 | [Viestintäsuunnitelma](Viestintäsuunnitelma) | | | | |
