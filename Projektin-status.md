@@ -1,7 +1,7 @@
 ## 25.1.2016
 
   * Tehtiin Riskianalyysi, Ryhmäesittely, Ryhmännimi ja Trelloon suunniteltiin kysymykset.
-  * Tällä hetkellä hiotaan kysymyksiä ja valmistellaan asiakasprofiilit ja selvitetään  
+  * Tällä hetkellä hiotaan kysymyksiä ja valmistellaan asiakasprofiilit ja selvitetään sidosryhmät 
   * Seuraavaksi käännetään kaikki materiaali englanniksi
 
 ## 21.1.2016
