@@ -16,7 +16,7 @@ Salattu/Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+Kuka omistaa dokumentin? JAMK University of Applied Sciences 
 
 
 
@@ -34,17 +34,17 @@ Sisällysluettelo ?
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+  * Mitä määritetyltä palvelulta odotetaan? A game for nurses which teaches them drug dosage calculations, active ingredient identification, how the dosage is administered and identifying the side effects of the drugs.
+  * Asiakastarina? Makes learning easier for those who need to study for exams or for those who need motivation for studying.
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
+  * Kuka on tilaaja, yhteistiedot ? Niilo Kuokkanen 0400-976744, Eila-Marjatta Rahunen 040-7230326
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
+  * Kuka on toimittaja, yhteistiedot ? Marko “NarsuMan” Rintamäki, Matti Mieskolainen ja Paavo Nelimarkka 
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Aikataulu
