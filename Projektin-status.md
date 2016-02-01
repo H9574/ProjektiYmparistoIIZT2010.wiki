@@ -1,3 +1,15 @@
+## 1.2.2016
+
+  * Vaatimusmäärittelyyn tehty sidosryhmät, asikasprofiilit, käyttäjäpolku
+  * Hannele Tyrväinen, lääkkeiden asiantuntija
+  * Seuraavaksi pelisuunnitelmia ja mock versio asiakkaalle parhaasta ideasta
+
+## 28.1.2016
+
+  * Kysymysten kääntäminen englanniksi
+  * Asiakkaan haastattelu ja tarkka tehtävän kuvaus
+  * Seuraavaksi alueen rajaus peliä varten
+
 ## 25.1.2016
 
   * Tehtiin Riskianalyysi, Ryhmäesittely, Ryhmännimi ja Trelloon suunniteltiin kysymykset.
