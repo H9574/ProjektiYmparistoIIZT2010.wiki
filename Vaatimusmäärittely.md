@@ -90,12 +90,11 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Customer Profiles
 
-  * Customer 1, Entry exam student (oppilas, joka hakee opiskelemaan)
-  * Customer 2, (alkutason opiskelijat, tarvitsee perustietoja)
-  * Customer 3, (keskitason opiskelija, tarvitsee syventävästi tietoja)
-  * Customer 4, (loppu vaiheen opiskelija, käytäntöä ja syventäviä tietoja)
-  * Customer 5, (Valmistunut oppilas, joka kaipaa kertausta)
-  * Customer 6, 
+  * Customer 1, Entry exam student (oppilas, joka hakee opiskelemaan, alkua lääkelaskennasta, peruslääkkeet)
+  * Customer 2, (alkutason opiskelijat, tarvitsee perustietoja, lääkelaskennan perusteet, lääkeselosteen lukeminen, peruslääkkeiden vaikuttavat aineet)
+  * Customer 3, (keskitason opiskelija, tarvitsee syventävästi tietoja, syventävät lääkelaskut, vaikuttavat lääkeaineet, lääkeselostuksen lukeminen)
+  * Customer 4, (loppu vaiheen opiskelija, käytäntöä ja syventäviä tietoja, itsenäinen päätöksenteko, soveltavat lääkelaskut, lääkeselostuksen lukeminen, vaikuttavat lääkeaineet)
+  * Customer 5, (Valmistunut oppilas, joka kaipaa kertausta, itsenäinen päätöksenteko, soveltavat lääkelaskut, lääkeselostuksen lukeminen, vaikuttavat lääkeaineet)
 
 ## Customer Journey Maps
 
