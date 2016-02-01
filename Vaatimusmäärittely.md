@@ -94,20 +94,20 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
   *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
-## Asiakasprofiilit (Customer Profiles)
+## Customer Profiles
 
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
-  * Asiakas 5, 
-  * Asiakas 6
+  * Customer 1, Entry exam student (oppilas, joka hakee opiskelemaan)
+  * Customer 2, (alkutason opiskelijat, tarvitsee perustietoja)
+  * Customer 3, (keskitason opiskelija, tarvitsee syventävästi tietoja)
+  * Customer 4, (loppu vaiheen opiskelija, käytäntöä ja syventäviä tietoja)
+  * Customer 5, (Valmistunut oppilas, joka kaipaa kertausta)
+  * Customer 6, 
 
-## Asiakaspolku(Customer Journey Maps)
+## Customer Journey Maps
 
-  * Tarkennetaan kuvausta  ?
+  * 
 
-## Palvelun osa-aluejako (Service Domain areas)
+## Service Domain areas
 
 Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
