@@ -2,9 +2,9 @@
 ### Projektiympäristö 2016
 ## Ryhmä Anarkianeuvosto (eli ryhmä H)
 
-Ryhmään Anarkianeuvosto kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka ja Ville Koivurova.
+Ryhmään Anarkianeuvosto (tutummin Hönö) kuuluu Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka ja Ville Koivurova.
 
-
+![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/hono.png)
 
 | Mitä | Kuka vastaa | Muuta | Huomiota | 
 |:----:|:----:|:-----:|:-----:|:-----:|
