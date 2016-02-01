@@ -61,11 +61,7 @@ Sisällysluettelo ?
 
 ## Palvelun/ohjelmiston sidosryhmät ja asiakkaat (Service and customers) 
 
-### Sidosryhmät (Stakeholders)
-
-https://en.wikipedia.org/wiki/Stakeholder_analysis
-
-Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
+### Stakeholders
 
   * Our team, Sanna, Ville, Ellinoora, Jesse, Kalle
   * JAMK University of Applied Sciences, owner, sponsor
