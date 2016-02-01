@@ -78,7 +78,7 @@ Sisällysluettelo ?
  
 ## Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/SidosryhmaKartta.PNG)
 
   * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
