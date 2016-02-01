@@ -102,7 +102,7 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Customer Journey Maps
 
-  * 
+![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/AsiakasPolku.PNG)
 
 ## Service Domain areas
 
