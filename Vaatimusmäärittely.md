@@ -94,11 +94,11 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Customer Profiles
 
-  * Customer 1, Entry exam student (oppilas, joka hakee opiskelemaan, alkua lääkelaskennasta, peruslääkkeet)
-  * Customer 2, (alkutason opiskelijat, tarvitsee perustietoja, lääkelaskennan perusteet, lääkeselosteen lukeminen, peruslääkkeiden vaikuttavat aineet)
-  * Customer 3, (keskitason opiskelija, tarvitsee syventävästi tietoja, syventävät lääkelaskut, vaikuttavat lääkeaineet, lääkeselostuksen lukeminen)
-  * Customer 4, (loppu vaiheen opiskelija, käytäntöä ja syventäviä tietoja, itsenäinen päätöksenteko, soveltavat lääkelaskut, lääkeselostuksen lukeminen, vaikuttavat lääkeaineet)
-  * Customer 5, (Valmistunut oppilas, joka kaipaa kertausta, itsenäinen päätöksenteko, soveltavat lääkelaskut, lääkeselostuksen lukeminen, vaikuttavat lääkeaineet)
+  * Customer 1, Person studying for entry exams, needs the basics of drug calculations and common drugs. (oppilas, joka hakee opiskelemaan, alkua lääkelaskennasta, peruslääkkeet)
+  * Customer 2, Early-program student, needs the basics of drug calculations, reading patient information leaflets, active ingredients of common drugs. (alkutason opiskelijat, tarvitsee perustietoja, lääkelaskennan perusteet, lääkeselosteen lukeminen, peruslääkkeiden vaikuttavat aineet)
+  * Customer 3, Mid-program student, needs comprehensive knowledge, advanced drug calculations, reading patient information leaflets, active ingredients of drugs. (keskitason opiskelija, tarvitsee syventävästi tietoja, syventävät lääkelaskut, vaikuttavat lääkeaineet, lääkeselostuksen lukeminen)
+  * Customer 4, Late-program student, needs comprehensive knowledge and applying skills in practice, applied drug calculations, reading patient information leaflets, active ingredients of drugs. (loppu vaiheen opiskelija, käytäntöä ja syventäviä tietoja, itsenäinen päätöksenteko, soveltavat lääkelaskut, lääkeselostuksen lukeminen, vaikuttavat lääkeaineet)
+  * Customer 5, Graduated student, needs to study and make drug choices independently, applied drug calculations, reading patient information leaflets, active ingredients of drugs. (Valmistunut oppilas, joka kaipaa kertausta, itsenäinen päätöksenteko, soveltavat lääkelaskut, lääkeselostuksen lukeminen, vaikuttavat lääkeaineet)
 
 ## Customer Journey Maps
 
