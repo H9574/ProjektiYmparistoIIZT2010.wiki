@@ -77,6 +77,14 @@ Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuo
   * AsiakasRyhmäZ, maastamuuttajat
   * Bad Man, kiusantekijä
   * Snake Consulting Oy, kilpailija
+
+  * Our team, Sanna, Ville, Ellinoora, Jesse, Kalle
+  * JAMK University of Applied Sciences, owner, sponsor
+  * Marko R & Matti M & Paavo N, instructor
+  * Niilo & Eila, Employer
+  * Other teams, rival/partner
+  * Student, primery user
+  * User, other user
  
 ## Sidosryhmäkartta (Stakeholder map)
 
