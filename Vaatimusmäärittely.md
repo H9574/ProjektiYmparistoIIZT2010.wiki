@@ -70,6 +70,7 @@ Sisällysluettelo ?
   * Other teams, rival/partner
   * Student, primary user
   * User, other user
+  * Need for Speed (N4S)
  
 ## Sidosryhmäkartta (Stakeholder map)
 
