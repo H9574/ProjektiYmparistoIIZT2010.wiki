@@ -37,14 +37,17 @@ Sisällysluettelo ?
   * Mitä määritetyltä palvelulta odotetaan? A game for nurses which teaches them drug dosage calculations, active ingredient identification, how the dosage is administered and identifying the side effects of the drugs.
   * Asiakastarina? Makes learning easier for those who need to study for exams or for those who need motivation for studying.
 
-### Tilaaja
+### Customer
 
-  * Kuka on tilaaja, yhteistiedot ? Niilo Kuokkanen 0400-976744, Eila-Marjatta Rahunen 040-7230326
+  * Niilo Kuokkanen 0400-976744
+  * Eila-Marjatta Rahunen 040-7230326
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
-### Toimittaja
+### Distributor
 
-  * Kuka on toimittaja, yhteistiedot ? Marko “NarsuMan” Rintamäki, Matti Mieskolainen ja Paavo Nelimarkka 
+  * Marko “NarsuMan” Rintamäki
+  * Matti Mieskolainen
+  * Paavo Nelimarkka 
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Aikataulu
@@ -59,7 +62,7 @@ Sisällysluettelo ?
 | Esi-katselmointi | 25.2.2017 | |  | P1 |
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
 
-## Palvelun/ohjelmiston sidosryhmät ja asiakkaat (Service and customers) 
+## Service and customers
 
 ### Stakeholders
 
