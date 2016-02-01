@@ -67,6 +67,7 @@ Sisällysluettelo ?
   * JAMK University of Applied Sciences, owner, sponsor
   * Marko R & Matti M & Paavo N, instructor
   * Niilo & Eila, employer
+  * Hannele Tyrväinen, expert
   * Other teams, rival/partner
   * Student, primary user
   * User, other user
