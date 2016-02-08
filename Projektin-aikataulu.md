@@ -7,5 +7,6 @@
 
 ## Kirjataan tämän tärkeät päivämäärät projektiryhmän omasta näkökulmasta!
 
-  * 1.2.2017 asdklfjalskdöjflsdjaf
-  * 17.2.2017 asdasdasdfasdfjflsdjaf
+  * 11.1.2016 Assignment
+  * 28.1.2016 Interview of the client
+  * 15.2.2016 Presentation of the mockup
