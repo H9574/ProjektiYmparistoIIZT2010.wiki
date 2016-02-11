@@ -1,3 +1,9 @@
+## 11.2.2016
+
+  * Mockup is ready
+  * Inventation email for testing is ready and send
+  * Translating assigments is half way ready
+
 ## 1.2.2016
 
   * Vaatimusmäärittelyyn tehty sidosryhmät, asikasprofiilit, käyttäjäpolku
