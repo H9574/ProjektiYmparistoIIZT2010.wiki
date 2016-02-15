@@ -1,8 +1,8 @@
 
 ### Projektiympäristö 2016
-## Hönö
+## Team Hönö
 
-Group H (Hönö) consists of Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka and Ville Koivurova.
+Group H (Team Hönö) consists of Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka and Ville Koivurova.
 
 ![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/hono.png)
 
