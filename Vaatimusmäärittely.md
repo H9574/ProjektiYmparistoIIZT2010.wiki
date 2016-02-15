@@ -164,7 +164,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
+![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/Kayttotapaukset.PNG)
 
 ### Käyttötapaus 1
 
