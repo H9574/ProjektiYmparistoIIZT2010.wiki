@@ -1,13 +1,13 @@
 ## Sanna Räisänen
 
-| Nimi | Päivä | Aika | Tehtävät |
+| Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
-| HessuHopo | 1.1.2016 | 3 h | templaattin sivujen käpistelylä |
+| Omanimi | 1.1.2016 | 1 h | esimerkki |
 | HessuHopo | 2.1.2016 | 3 h | Projektisuunnitelman tekoa |
 | HessuHopo | 3.1.2016 | 3 h | templaattin sivujen käpistelylä |
 | HessuHopo | 4.1.2016 | 3 h | Projektisuunnitelman tekoa |
 | HessuHopo | 5.1.2016 | 3 h | templaattin sivujen käpistelylä |
-| Tuntikertymä yhteensä | =  | 15/90 h | Arvioitu kokonaistyöaika 90 h |
+| Total | =  | 0/100 h | Estimated total: 100 h |
 
 ## Ellinoora Aurasmaa
 
@@ -18,7 +18,7 @@
 | JopoMan | 3.1.2016 | 1 h | templaattin sivujen käpistelylä |
 | JopoMan | 4.1.2016 | 3 h | JQuery harjoittelua |
 | JopoMan | 5.1.2016 | 3 h | MySQL JQuery db integration |
-| Tuntikertymä yhteensä | =  | 13/90 h | Arvioitu kokonaistyöaika 90 h |
+| Tuntikertymä yhteensä | =  | 0/90 h | Arvioitu kokonaistyöaika 90 h |
 
 ## Kalle Rantala
 
