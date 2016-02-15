@@ -102,6 +102,12 @@ The prototype of the game will be run in a browsers. This means that most of the
 
 The sectors will circulate among database access for retrieving data to locally saving data in a target device. Also the code base for the database and to the running application is required.
 
+There will be:
+* a settings/configure panel
+* the game panel
+* end of the game panels
+* statistic panel
+
 Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
