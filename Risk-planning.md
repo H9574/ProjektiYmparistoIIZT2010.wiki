@@ -1,6 +1,6 @@
 | RISK ID |	Description | Seriousness | Responsibility | Plan |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | Team member sick |  V3 |  Sanna | Let the others know. Check the [Viestintäsuunnitelma](). |
+| RIS01 | Team member sick |  V3 |  Sanna | Let the others know. Check the [communication plan](communication plan). |
 | RIS02 | Porukka väsähtää kesken projektin | V1 | Kaikki | Kahvi, piristeet, tauot |
 | RIS03 | Jonkun kehitysympäristö leviää käsiin | V2 | Kaikki | Kukaan ei viskaa kehitysympäristöään kuudennesta kerroksesta ilman muiden suostumusta. Kirjallinen lupa pyydettävä projektipäälliköltä |
 | RIS04 | Joku katoaa (Ville) | V1 | Ville, Sanna | Metsästetään käsiin keinoja kaihtamatta. (puhelin, irc, pulina) |
