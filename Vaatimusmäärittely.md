@@ -8,29 +8,31 @@ tv:NarsuMan
 
 ## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+Document version number  X.Y
 
-### Materiaalin luokittelu
+### Classification
 
-Salattu/Julkinen
+Private/Public
 
-### Oikeudet
+### Permissions
 
-Kuka omistaa dokumentin? JAMK University of Applied Sciences 
+Who owns this document? JAMK University of Applied Sciences 
 
 
 
-## Sisältö
+## Contents
 
 Sisällysluettelo ?
 
 
-## Johdatus
+## Intro
 
   * Mikä on tämän dokumentin tehtävä? 
   * Mihin se liittyy ? 
   * Tärkeätä tietää
   * Oleellista lukijalle ?
+
+  *This document describes crequirement spesifications of a medical learning game
 
 ### Userstory
 
