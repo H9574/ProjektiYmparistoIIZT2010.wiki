@@ -49,12 +49,7 @@ coming soon.
 
 ### Timetable
 
-| Etappi | Alkaa | Loppuu | | | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+* [Project timetable](https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Project-timetable)
 
 ## Service and customers
 
