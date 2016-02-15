@@ -1,13 +1,13 @@
 | RISK ID |	Description | Seriousness | Responsibility | Plan |
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | Team member sick |  V3 |  Sanna | Let the others know. Check the [communication plan](communication-plan). |
-| RIS02 | Porukka väsähtää kesken projektin | V1 | Kaikki | Kahvi, piristeet, tauot |
-| RIS03 | Jonkun kehitysympäristö leviää käsiin | V2 | Kaikki | Kukaan ei viskaa kehitysympäristöään kuudennesta kerroksesta ilman muiden suostumusta. Kirjallinen lupa pyydettävä projektipäälliköltä |
-| RIS04 | Joku katoaa (Ville) | V1 | Ville, Sanna | Metsästetään käsiin keinoja kaihtamatta. (puhelin, irc, pulina) |
-| RIS05 | Joku rikkoo tietokannan | V2 | Jesse + apu | Pyritään ennalta ehkäisyyn. Jos tapahtuu niin itketään |
-| RIS06 | Joku rikkoo koodikannan | V2 | Ville | Laitetaan uudestaan pystyyn  |
-| RIS07 | Asiakas katoaa | V5 | Kurssin vetäjät | Laskutetaan silti |
-| RIS08 | Asiakas muuttaa vaatimuksiaan kesken projektin | V3 | Kaikki | Yritetään neuvottelua, jos ei onnistu laskutetaan tuplana ja aloitetaan niin kaukaa kuin tarvitsee paniikissa ja kyrsiintyneenä. |
+| RIS02 | Team becomes exhausted | V1 | Everyone | Coffee, stimulants, breaks |
+| RIS03 | A development environment breaks | V2 | Everyone | No one throws their development environment from the sixth floor without a written permission from the project manager. |
+| RIS04 | Someone disappears | V1 | Ville, Sanna | They will be ruthlessly hunted. |
+| RIS05 | Someone breaks the database | V2 | Jesse + help | Cry. |
+| RIS06 | Someone breaks the code | V2 | Ville | Repair the code. |
+| RIS07 | The client disappears | V5 | Distributor | Send the bill after them. |
+| RIS08 |The client changes the software requirements | V3 | Everyone | Negotiate or charge a double price. |
 | RISXX | | | | |
 | RISXX | | | | |
 
