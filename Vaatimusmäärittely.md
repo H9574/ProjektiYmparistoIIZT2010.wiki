@@ -98,6 +98,10 @@ Sisällysluettelo ?
 
 ## Service Domain areas
 
+The prototype of the game will be run in a browsers. This means that most of the HTML5 compatible browsers will likely be usable. Game should work, as is from desktop computers to mobile devices.
+
+The sectors will circulate among database access for retrieving data to locally saving data in a target device. Also the code base for the database and to the running application is required.
+
 Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
