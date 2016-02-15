@@ -32,10 +32,10 @@ Sisällysluettelo ?
   * Tärkeätä tietää
   * Oleellista lukijalle ?
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
+### Userstory
 
-  * Mitä määritetyltä palvelulta odotetaan? A game for nurses which teaches them drug dosage calculations, active ingredient identification, how the dosage is administered and identifying the side effects of the drugs.
-  * Asiakastarina? Makes learning easier for those who need to study for exams or for those who need motivation for studying.
+  * A game for nurses which teaches them drug dosage calculations, active ingredient identification, how the dosage is administered and identifying the side effects of the drugs.
+  *  Makes learning easier for those who need to study for exams or for those who need motivation for studying.
 
 ### Customer
 
@@ -50,10 +50,7 @@ Sisällysluettelo ?
   * Paavo Nelimarkka 
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
-### Aikataulu
-
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
+### Timetable
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -76,21 +73,14 @@ Sisällysluettelo ?
   * User, other user
   * Need for Speed (N4S)
  
-## Sidosryhmäkartta (Stakeholder map)
+## Stakeholder map
 
 ![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/SidosryhmaKartta.PNG)
 
-  * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
-
-## Yleinen palvelun asiakaspolku (General Customer Journey)
+## General Customer Journey
 
 ![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/YleinenAsiakasPolku.PNG)
-
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
 ## Customer Profiles
 
