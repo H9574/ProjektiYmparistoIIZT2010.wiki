@@ -9,14 +9,15 @@
 * Lead English translator
 * Watches the clock
 
-###Programmer/Koodiapina: Ville
-* Ohjelmoi
-* On passattavana
+###Programmer/Code monkey: Ville
+* Lead programmer
+* Needs to be loved and cared for 
 
-###Analyytikko/Nalkuttaja: Kalle
-* Kirjoitusvirheiden korjaus (Sanna erityistarkkailussa)
-* Asioiden oikaisu (Taas Sanna)
+###Analytic/Complainer: Kalle
+* Proofreader / Spell checker (Specially audits Sanna)
+* Information double checking (Sanna again)
 
-###Yleissäheltäjä/Maskotti: Jesse
-* On jossain nurkassa
-* Juo kahvia
+###Database manager/General goofer/Mascot: Jesse
+* Databases 
+* Hides in some corner
+* Drinks coffee
