@@ -8,16 +8,16 @@ Group H (Hönö) consists of Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala
 
 | What | Who | Other information | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Aikataulut](projektin-aikataulu) | Sanna | | | |
-| [Projektin tilannekatsaus](projektin-status) | Sanna, Jesse | | | |
-| [Tyoajan seuranta](tyoajan-seuranta) | Kaikki | | | |
-| [Projektiryhmän esittely](Keitä-me-olemme-ja-mitä-me-teemme) | | | | |
-| [Aikataulu & resurssointi](GANTT-kaavio) | Ville | | | |
-| [Projektisuunnitelma](projektisuunnitelma) | | | | |
-| [Viestintäsuunnitelma](Viestintäsuunnitelma) | | | | |
-| [Projektin riskit](https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Riskienhallintasuunnitelma) | | | | |
-| [Projektisopimus](Projektisopimukset) | | | | |
-| [Vaatimusmääritelmä](Vaatimusmäärittely) | | | | |
-| [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
-| [Käyttöohjeet & dokumentaatio](installation-guide) |Ellinoora | | | |
-| [Projektin tarkistuslista](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
+| [Project timetable](projektin-aikataulu) | Sanna | | | |
+| [Project status](projektin-status) | Sanna, Jesse | | | |
+| [Time-tracking](tyoajan-seuranta) | Kaikki | | | |
+| [Project group introduction](Keitä-me-olemme-ja-mitä-me-teemme) | | | | |
+| [Timetable and resources](GANTT-kaavio) | Ville | | | |
+| [Project plan](projektisuunnitelma) | | | | |
+| [Communication plan](Viestintäsuunnitelma) | | | | |
+| [Project risks](https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Riskienhallintasuunnitelma) | | | | |
+| [Project contract](Projektisopimukset) | | | | |
+| [Requirements specification](Vaatimusmäärittely) | | | | |
+| [Technical documentation](suunnittelu-ja-toteutus) | | | | |
+| [Instructions](installation-guide) |Ellinoora | | | |
+| [Project checklist](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
