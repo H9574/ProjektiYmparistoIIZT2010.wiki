@@ -6,33 +6,28 @@ tv:NarsuMan
 
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## Requirements specification 
 
 Document version number  X.Y
 
 ### Classification
 
-Private/Public
+Public
 
 ### Permissions
 
-Who owns this document? JAMK University of Applied Sciences 
+Owner of this document is JAMK University of Applied Sciences and Team Hönö. 
 
 
 
 ## Contents
 
-Sisällysluettelo ?
+coming soon.
 
 
 ## Intro
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
-
-  *This document describes crequirement spesifications of a medical learning game
+  * This document describes requirement specifications of a medical learning game
 
 ### Userstory
 
@@ -43,14 +38,14 @@ Sisällysluettelo ?
 
   * Niilo Kuokkanen 0400-976744
   * Eila-Marjatta Rahunen 040-7230326
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  
 
 ### Distributor
 
   * Marko “NarsuMan” Rintamäki
   * Matti Mieskolainen
   * Paavo Nelimarkka 
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  
 
 ### Timetable
 
