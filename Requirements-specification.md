@@ -76,11 +76,11 @@ coming soon.
 
 ## Customer Profiles
 
-  * Customer 1, Person studying for entry exams, needs the basics of drug calculations and common drugs. (oppilas, joka hakee opiskelemaan, alkua lääkelaskennasta, peruslääkkeet)
-  * Customer 2, Early-program student, needs the basics of drug calculations, reading patient information leaflets, active ingredients of common drugs. (alkutason opiskelijat, tarvitsee perustietoja, lääkelaskennan perusteet, lääkeselosteen lukeminen, peruslääkkeiden vaikuttavat aineet)
-  * Customer 3, Mid-program student, needs comprehensive knowledge, advanced drug calculations, reading patient information leaflets, active ingredients of drugs. (keskitason opiskelija, tarvitsee syventävästi tietoja, syventävät lääkelaskut, vaikuttavat lääkeaineet, lääkeselostuksen lukeminen)
-  * Customer 4, Late-program student, needs comprehensive knowledge and applying skills in practice, applied drug calculations, reading patient information leaflets, active ingredients of drugs. (loppu vaiheen opiskelija, käytäntöä ja syventäviä tietoja, itsenäinen päätöksenteko, soveltavat lääkelaskut, lääkeselostuksen lukeminen, vaikuttavat lääkeaineet)
-  * Customer 5, Graduated student, needs to study and make drug choices independently, applied drug calculations, reading patient information leaflets, active ingredients of drugs. (Valmistunut oppilas, joka kaipaa kertausta, itsenäinen päätöksenteko, soveltavat lääkelaskut, lääkeselostuksen lukeminen, vaikuttavat lääkeaineet)
+  * Customer 1, Person studying for entry exams, needs the basics of drug calculations and common drugs.
+  * Customer 2, Early-program student, needs the basics of drug calculations, reading patient information leaflets, active ingredients of common drugs.
+  * Customer 3, Mid-program student, needs comprehensive knowledge, advanced drug calculations, reading patient information leaflets, active ingredients of drugs.
+  * Customer 4, Late-program student, needs comprehensive knowledge and applying skills in practice, applied drug calculations, reading patient information leaflets, active ingredients of drugs.
+  * Customer 5, Graduated student, needs to study and make drug choices independently, applied drug calculations, reading patient information leaflets, active ingredients of drugs.
 
 ## Customer Journey Maps
 
@@ -109,7 +109,6 @@ There will be:
   * Signing in
   * Chancing password
   * Changing settings
-  
   * Test if you can break it
   
 
@@ -171,8 +170,6 @@ There will be:
 
 ## Technical Requirements
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
-
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
@@ -180,21 +177,22 @@ There will be:
 |YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
 |YVA0004| moi | Tekninen | "ASAP"-tuotantotiimi | P1 |
 
+* How to read: P1 = Most important, P3 = Essential, P5 = Worth of mention
+
 ## Functional Requirements
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001| identify connection between the drug and its active ingredient | functional | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| drug calculation | functional |  "ASAP"-tuotantotiimi | P1 |
-|VAT0003|  | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0001| identify connection between the drug and its active ingredient | functional |  | P1 |
+|VAT0002| drug calculation | functional |   | P1 |
+|VAT0003| User can change his/hers password | functional |  | P3 |
 |VAT0004|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0005| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0006| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0005|  | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+ * How to read: P1 = Most important, P3 = Essential, P5 = Worth of mention
 
 
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
+## Non-Functional Requirements
 
   * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
@@ -204,37 +202,30 @@ There will be:
 |VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
 |VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * How to read: P1 = Most important, P3 = Essential, P5 = Worth of mention
 
-### Käytettävyys
+### Useable
 
   * Mitä on otettava huomioon ?
   * Asiakkaan toiveet ?
   * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
 
-# Käyttöliittymä prototyyppi
+# Prototype
+
+* [mockup](https://ninjamock.com/s/4TWZS)
 
 
-### Prototyypin esittely
+## Architecture of the software
 
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
-
-
-## Palvelun/ohjelmiston arkkitehtuuri
-
-  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
-  * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
-  
-
+* [Technical plan]()
 ![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
 
-   * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
+   * [Real life example](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
 
 
 
 
-### Luokkaehdokkaat (Class proposal)
+### Class proposal
 
   * Yleensä osa tarkempaa suunnittelua
   * Voidaan viitata linkeillä...
@@ -243,19 +234,19 @@ There will be:
 
 ![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
-### Luokkamalli (Class Diagram)
+### Class Diagram
 
   * Ainoastaan karkea kuvaus tarpeen ?
 
 ![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
 
-### Toiminta kuvaus (Sequence Diagram)
+### Sequence Diagram
 
   * Sekvenssikuvalla on aika kätevä esittää muutakin
 
 ![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
 
-### Sijoittelunäkymä (Deployment diagram
+### Deployment diagram
 
   * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
   * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
@@ -264,22 +255,24 @@ There will be:
 ![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 
 
-## Riskiperustainen esi-testaussuunnitelma
+## Risk based test planning
 
-### Tunnistetut riskit ja testikohtee
+### Identified risks and test target
 
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-##  Julkaisusuunnitelma ja priorisointi
-
-Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
-Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
+  * Risk -> Need of test
+  * Requirement -> Need of test
 
 
-Toiminnallisuudet ja toteuttamisjärjestys
+##  Release plan and prioritizing
 
+[Check Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
+[Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
+
+
+Functionalities and implementation oreder
+Coming soon
+
+Example
   * Ominaisuus 1 - Maaliskuu 2019
   * Ominaisuus 3 - Huhtikuu 2019
   * Ominaisuus 5 - Toukokuu 2019
@@ -287,13 +280,10 @@ Toiminnallisuudet ja toteuttamisjärjestys
   *     
 
 
-### Priorisointi 
+### Priorization
 
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Standardit ja lähteet
+## Standards
 
   * ISTQB
   * IPMA
@@ -301,8 +291,6 @@ Toiminnallisuudet ja toteuttamisjärjestys
 
 
 
-# Lähteet
-
-# Lähteitä
+# References
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
