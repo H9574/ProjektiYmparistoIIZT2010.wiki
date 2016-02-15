@@ -121,25 +121,23 @@ There will be:
   * look and symbols of medicines
   * explonation if wrong medicine
 
-### Ominaisuus 3
+### Scores
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * General Success in learning
+  * To be able to compare ones own progress to others
+  
 
-### Ominaisuus 4
+### Database
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Has descriptions about medicines
+  * Update possibilities 
+  * Generating questions
+  * recover passwords
+  * delete profiles etc.
+  
+## Use Cases
 
-## Käyttötapaukset
-
-### Tärkeimmät käyttötapaukset kuvana
+### Most important use cases
 
 ![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/Kayttotapaukset.PNG)
 
