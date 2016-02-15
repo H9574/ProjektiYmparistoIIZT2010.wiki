@@ -10,7 +10,7 @@ Group H (Team Hönö) consists of Sanna Räisänen, Ellinoora Aurasmaa, Kalle Ra
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Project timetable](projektin-aikataulu) | Sanna | | | |
 | [Project status](projektin-status) | Sanna, Jesse | | | |
-| [Time-tracking](tyoajan-seuranta) | Kaikki | | | |
+| [Time-tracking](time-tracking) | Kaikki | | | |
 | [Project group introduction](Keitä-me-olemme-ja-mitä-me-teemme) | | | | |
 | [Timetable and resources](GANTT-kaavio) | Ville | | | |
 | [Project plan](projektisuunnitelma) | | | | |
