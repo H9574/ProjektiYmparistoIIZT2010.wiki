@@ -1,13 +1,13 @@
-##Ryhmä Hönöneuvosto
-###Manageri/Eläintarhanpitäjä/Diktaattori: Sanna
-* Ruoskan hallitsija
-* Projektin pääohjaaja
-* Viestintävastaava (alias puhelinluettelo/metsästäjä)
+##Hönö
+###Manager/Zoo keeper / Sole Dictator: Sanna
+* One with the whip
+* Projects Manager
+* Communications Manager (alias Phone number / hunter)
 
-###Sihteeri/Kahvinkeittäjä: Ellinoora
+###Secretary/Coffee maker : Ellinoora
 * Chairman
-* Englannin kääntäjä
-* Varmistaa tauot
+* Lead English translator
+* Watches the clock
 
 ###Programmer/Koodiapina: Ville
 * Ohjelmoi
