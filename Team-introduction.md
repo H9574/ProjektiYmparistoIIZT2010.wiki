@@ -1,23 +1,23 @@
 ##Hönö
-###Manager/Zoo keeper / Sole Dictator: Sanna
+###Manager/Zoo Keeper / Sole Dictator: Sanna
 * One with the whip
 * Projects Manager
-* Communications Manager (alias Phone number / hunter)
+* Communications Manager (alias phonebook / hunter)
 
-###Secretary/Coffee maker : Ellinoora
+###Secretary/Coffee Maker : Ellinoora
 * Chairman
 * Lead English translator
 * Watches the clock
 
-###Programmer/Code monkey: Ville
+###Programmer/Code Monkey: Ville
 * Lead programmer
 * Needs to be loved and cared for 
 
-###Analytic/Complainer: Kalle
+###Analyst/Complainer: Kalle
 * Proofreader / Spell checker (Specially audits Sanna)
-* Information double checking (Sanna again)
+* Information doublechecking (Sanna again)
 
-###Database manager/General goofer/Mascot: Jesse
+###Database Manager/General Goofer/Mascot: Jesse
 * Databases 
 * Hides in some corner
 * Drinks coffee
