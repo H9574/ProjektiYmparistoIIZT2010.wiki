@@ -11,13 +11,13 @@
 | RISXX | | | | |
 | RISXX | | | | |
 
-| Vakavuusluokka | kuvaus | Muuta |
+| Seriousness | Description | Other information |
 |:----:|:----:|:----:|
-| V1 | Vakava ongelma | | 
+| V1 | A serious problem | | 
 | V2 | | | 
 | V3 | | | 
 | V4 | | | 
-| V5 | Ei haittaa, mutta tarkkailaan | | 
+| V5 | Not an issue, but will be monitored | | 
 
 ## Esimerkkejä todellisesta elämästä
 
