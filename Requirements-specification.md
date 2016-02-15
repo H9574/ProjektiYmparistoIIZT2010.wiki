@@ -159,13 +159,13 @@ There will be:
 
 ## Risks
 
-   * [Risks](https://fi.wikipedia.org/wiki/Riskienhallinta)
+   * [Risk planning](https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Risk-planning)
 
 | Requirement ID | Description | Type | Section | Resbonsible | Prioritet | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Käyttäjämäärän äkillinen lisääntyminen, esim poikkeustilanteen aikana | - | P1 |
-|RISK002| Palvelun käytettävyys heikkenee kovan kuormituksen aikana | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
+|RISK001| Increase user activity, example exercise | - | P1 |
+|RISK002| Availability of the service is reduced during heavy load | Functional |  | P5 |
+|RISK003| Weak network effect of use of the service | Functional | - | P3 |
 
   * How to read: P1 = Most important, P3 = Essential, P5 = Worth of mention
 
