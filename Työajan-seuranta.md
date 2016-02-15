@@ -1,4 +1,4 @@
-## HessuHopo
+## Sanna Räisänen
 
 | Nimi | Päivä | Aika | Tehtävät |
 |:----:|:----:|:----:|:----:|
@@ -9,7 +9,7 @@
 | HessuHopo | 5.1.2016 | 3 h | templaattin sivujen käpistelylä |
 | Tuntikertymä yhteensä | =  | 15/90 h | Arvioitu kokonaistyöaika 90 h |
 
-## Jopoman
+## Ellinoora Aurasmaa
 
 | Nimi | Päivä | Aika | Tehtävät |
 |:----:|:----:|:----:|:----:|
@@ -20,7 +20,7 @@
 | JopoMan | 5.1.2016 | 3 h | MySQL JQuery db integration |
 | Tuntikertymä yhteensä | =  | 13/90 h | Arvioitu kokonaistyöaika 90 h |
 
-## Jopoman
+## Kalle Rantala
 
 | Nimi | Päivä | Aika | Tehtävät |
 |:----:|:----:|:----:|:----:|
@@ -31,7 +31,7 @@
 | JopoMan | 5.1.2016 | 3 h | MySQL JQuery db integration |
 | Tuntikertymä yhteensä | =  | 13/90 h | Arvioitu kokonaistyöaika 90 h |
 
-## Jopoman
+## Jesse Valjakka
 
 | Nimi | Päivä | Aika | Tehtävät |
 |:----:|:----:|:----:|:----:|
@@ -42,7 +42,7 @@
 | JopoMan | 5.1.2016 | 3 h | MySQL JQuery db integration |
 | Tuntikertymä yhteensä | =  | 13/90 h | Arvioitu kokonaistyöaika 90 h |
 
-## Jopoman
+## Ville Koivurova
 
 | Nimi | Päivä | Aika | Tehtävät |
 |:----:|:----:|:----:|:----:|
