@@ -98,41 +98,28 @@ There will be:
 * end of the game panels
 * statistic panel
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
-
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
-
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
-
-## Tärkeimmät piirteet/ominaisuudet (Features)
+## Features
 
   * Kirjataan tärkeimmät ominaisuudet
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Profile
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Signing in
+  * Chancing password
+  * Changing settings
+  
+  * Test if you can break it
+  
 
-### Ominaisuus 2
+### Game
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Choose right medicine
+  * Don't kill the patient
+  * Medicine calculations
+  * look and symbols of medicines
+  * explonation if wrong medicine
 
 ### Ominaisuus 3
 
