@@ -2,11 +2,7 @@
 
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
-| Omanimi | 1.1.2016 | 1 h | esimerkki |
-| HessuHopo | 2.1.2016 | 3 h | Projektisuunnitelman tekoa |
-| HessuHopo | 3.1.2016 | 3 h | templaattin sivujen käpistelylä |
-| HessuHopo | 4.1.2016 | 3 h | Projektisuunnitelman tekoa |
-| HessuHopo | 5.1.2016 | 3 h | templaattin sivujen käpistelylä |
+| Omanimi | 1.1.2016 | 0 h | esimerkki |
 | Total | =  | 0/100 h | Estimated total: 100 h |
 
 ## Ellinoora Aurasmaa
