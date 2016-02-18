@@ -42,7 +42,7 @@ Client representatives:
 ### 2.2  Responsibilities and process of decision making
 Team is democratic. Responsibilities are told in part 2.1. 
 ## 3 Timeline of project
-Timetable
+[Timetable](project-timetable)
 ### 3.1 Partitioning and phasing
 
 Partitioning and phasing will  be done on weekly basis because we don’t know the future. 
