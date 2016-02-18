@@ -19,6 +19,6 @@
 | V4 | | | 
 | V5 | Not an issue, but will be monitored | | 
 
-## Esimerkkejä todellisesta elämästä
+## Real life Examples 
 
-  * [Esimerkki 1](https://confluence.csc.fi/download/attachments/41157778/2014_04_08+Riskienhallintasuunnitelma+Oppijan+ehops.xls?version=1&modificationDate=1397471961223)
+  * [Example 1](https://confluence.csc.fi/download/attachments/41157778/2014_04_08+Riskienhallintasuunnitelma+Oppijan+ehops.xls?version=1&modificationDate=1397471961223)
