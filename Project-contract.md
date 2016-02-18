@@ -44,8 +44,8 @@ The Agreement may not be transferred without a prior written permission from the
 The Agreement shall terminate when the project assignment, described in Attachment 1, has been stated as completed through the decision by the Project Management Team; or on 28 April 2016, at the latest. The Agreement may be dissolved earlier by the written agreement of the Contracting Parties, if continuing the Project proves to be inexpedient. In such a case, the Contracting Parties shall have no liability for damages to one another, and they shall have no repayment obligation for costs incurred.
 ## 16 ATTACHMENTS TO THE AGREEMENT AND ORDER OF PRIORITY 
 The Agreement includes the following attachments: 
-Attachment 1: Project Plan
-Attachment 2: Composition of the Project Management Team
+* Attachment 1: Project Plan
+* Attachment 2: Composition of the Project Management Team
 In the event of any conflict between the Agreement and its attachments, the present Agreement shall take precedence, followed by the attachments in numerical order, from smallest to largest number.
 ## 17 SIGNATURES AND DATE
 This Agreement shall become effective upon signing by both Contracting Parties. Two identical copies of the Agreement have been made, one for each Contracting Party.
