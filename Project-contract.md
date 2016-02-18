@@ -5,14 +5,14 @@ The present project agreement (hereafter Agreement) has been made between the Sc
 ## 2 SUBJECT OF AGREEMENT
 The Agreement shall concern the development project also called the XX Project (hereafter Project). The Project shall aim to provide the students of The School of Health and Social Studies a game to help them with their studies in The School of Health and Social Studies.
 ## 3 CONTRACTUAL OBLIGATIONS OF THE PARTIES
-### 3.1 School of Information Technology
+ ### 3.1 School of Information Technology
 The School of Information Technology shall be obliged to specify the details of the project plan together with the Group, to give the Group the materials and data it needs, and to provide the Group with guidance and training regarding content, in order to achieve project objectives. In addition, the School of Information Technology shall be obliged to provide the Project with work premises, existing hardware, software, and other tools and items reserved for the Project. The School of Information Technology shall also provide the Group with guidance and training, mainly in groups, supporting the implementation of the project process.
-### 3.2 The Group
+ ### 3.2 The Group
 The Group shall be obliged to implement the Project in compliance with the project plan (Attachment 1), the specifications made to it later by the Project Management Team, and other amendments potentially agreed upon. The project work load of each Group member shall be about 100 working hours.
 ## 4 CONTRACTUAL RIGHTS OF THE PARTIES
-### 4.1 School of Information Technology
+ ### 4.1 School of Information Technology
 The School of Information Technology shall reserve full rights, including the right to modify and forward, to the results specified in the project plan of the Project (Attachment 1). This also includes proprietary right to the reports, other documents and materials given by the Group to the School of Information Technology as results of the Project.
-### 4.2 The Group
+ ### 4.2 The Group
 The students of the Group shall have the right to use the Project as their reference if they so wish.
 ## 5 INTANGIBLE RIGHTS
 Potential inventions, as well as works protected by copyrights and intangible rights protected by other intangible rights, produced in the Project, shall belong solely to the School of Information Technology. Should the Group produce relevant inventions during the Project, the School of Information Technology shall pay the Group members a reasonable compensation for them. 
@@ -48,7 +48,7 @@ The Agreement includes the following attachments:
 * Attachment 2: Composition of the Project Management Team
 In the event of any conflict between the Agreement and its attachments, the present Agreement shall take precedence, followed by the attachments in numerical order, from smallest to largest number.
 
- ## 17 SIGNATURES AND DATE
+## 17 SIGNATURES AND DATE
 This Agreement shall become effective upon signing by both Contracting Parties. Two identical copies of the Agreement have been made, one for each Contracting Party.
 		
 Jyväskylä University of Applied Sciences
