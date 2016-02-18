@@ -1,19 +1,19 @@
 ## 15.2.2016
 
-  * Translating is still not ready with no important documents
-  * Mockup was succesful, answers are in Trello
+  * Translating is still in progress with non-essential documents
+  * Mockup was successful, answers are in Trello
 
 ## 11.2.2016
 
   * Mockup is ready
-  * Inventation email for testing is ready and send
-  * Translating assigments is half way ready
+  * Invitation email for testing is ready and sent
+  * Translating assignments is halfway ready
 
 ## 1.2.2016
 
   * Requirements specification now includes stakeholders, customer profiles and user case.
   * Hannele Tyrväinen, medicine expert
-  * Plan for the game and mockup version of it for the client.
+  * Plan for the game and a mockup version of it for the client.
 
 ## 28.1.2016
 
