@@ -1,30 +1,23 @@
 
-Alkuperäinen löytyy täältä! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
+Original! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
 
+#	Project's parties
 
-Tämä on wiki muotoinen viestintäsuunnitelman esimerkki..
-
-
-#	Johdanto
-
-Tämä viestintäsuunnitelman tarkoituksena on määritellä X projektin yhteydessä käytetyt viestintämenetelmät ja  kanavat. Selkeällä ja yhdenmukaisella viestinnällä varmistetaan informaation kulku ja vaikutetaan projektin laatutavoitteiden toteutumiseen.
-#	Projektin osapuolet
-
-## Projektin osapuolet voidaan jakaa viestinnän näkökulmasta neljään eri ryhmään:
-  1.	Ryhmän jäsenet(nn, yy, zz, ym):
+  1.	Group members(nn, yy, zz, ym):
 * Sanna Räisänen
 * Ellinoora Aurasmaa
 * Kalle Rantala
 * Ville Koivurova
 * Jesse Valjakka
-  2.	Projektin ohjaajat([hh], jj, kk):
+  2.	Project's supervisors([hh], jj, kk):
 * Matti Mieskolainen
 * Marko Rintamäki (NarsuMan)
 * Paavo Nelimarkka
-  3.	Toimeksiantajan edustajat(aa, bb, cc):
-* Joku
-  4.	Ulkopuoliset henkilöt (esim. laitoksen johtaja, asiantuntijat jne.):
-* Kuka
+  3.	The mandate representative(aa, bb, cc):
+* Niilo
+* Eila-Marjatta Rahunen 
+  4.	Another:
+* 
 
 Tässä suunnitelmassa luodaan pohja projektiryhmän ja kolmen muun projektin sidosryhmän väliselle viestinnälle. 
 
