@@ -3,32 +3,35 @@ Original! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
 
 #	Project's parties
 
-  1.	Group members(nn, yy, zz, ym):
+  1.	Group members:
 * Sanna Räisänen
 * Ellinoora Aurasmaa
 * Kalle Rantala
 * Ville Koivurova
 * Jesse Valjakka
-  2.	Project's supervisors([hh], jj, kk):
+  2.	Project's supervisors:
 * Matti Mieskolainen
 * Marko Rintamäki (NarsuMan)
 * Paavo Nelimarkka
-  3.	The mandate representative(aa, bb, cc):
-* Niilo
+  3.	The mandate representative:
+* Niilo Kuokkanen
 * Eila-Marjatta Rahunen 
   4.	Another:
-* 
+* Hannele Tyrväinen
+* N4S
+* Other teams
+* JAMK University of Applied Sciences
 
-Tässä suunnitelmassa luodaan pohja projektiryhmän ja kolmen muun projektin sidosryhmän väliselle viestinnälle. 
+#	General communication channels
 
-#	Yleiset viestintäkanavat
-
-Anarkianeuvosto (ryhmä H) on käytettävissään viestintää varten: puhelin, sähköposti, whatsup, Trello sekä luonnollisesti erilaiset kirjallisen ja verbaalisen viestinnän muodot. 
-# Kirjallisessa viestinnässä käytettävät mallit
-Projektiin liittyvässä kirjallisessa viestinnässä käytetään
-* Yrityksen viestintä –kirjassa (Kortetniemi, 1997) esitettyjä asiakirjamalleja
-* JAMKin raportointiohjetta
-* jotain muuta (mitä?)
+Anarkianeuvosto (Group Hönö alias H) is using for communication next channels: telephone, email, whatsup, Trello and naturally different kind of verbal and written communication channels. 
+# Models used with written communication
+With project related written communication is used:
+* The document models
+* JAMK's report model
+* Trello
+* Github
+* In some cases Whatsup and email
 Dokumenttien elektroninen tallennusmuoto määritellään tarkemmin erityisessä dokumentointisuunnitelmassa. 
 #	Sisäinen viestintä
 
