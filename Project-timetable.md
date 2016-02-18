@@ -5,7 +5,7 @@
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide4.PNG)
 
 
-## Kirjataan tämän tärkeät päivämäärät projektiryhmän omasta näkökulmasta!
+## Dates!
 
   * 11.1.2016 Assignment
   * 28.1.2016 Interview of the client
