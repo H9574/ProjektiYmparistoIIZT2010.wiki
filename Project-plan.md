@@ -1,17 +1,17 @@
 # Content of project plan
-## 1  The description of the project and end product.
-In this document we describe project ‘’Project Hönö” background, goals, tasks, steps, resources and organization. Phases will be described shortly. 
+## 1  The description of the project and the end product
+In this document we describe project "Project Hönö” background, goals, tasks, steps, resources and organization. Phases will be described shortly. 
 
 
 ### 1.1 Background and starting points 
 Team Hönö developes game for nursing students. Project will be made in JAMK university of applied sciences in Systemproject course. 
 
 ### 1.2 Objectives and tasks
-Objective is to make game for nursing students, that they can use for learning drugs and drug calculations. Game will be developed mainly with team in group rooms. Project teams task is to keep all stakeholders up to date. After each steps phase report will be made which is used to inform the executive team of the progress. 
+Objective is to make a game for nursing students, that they can use for learning drugs and drug calculations. The game will be developed mainly with team in group rooms. Project team's task is to keep all stakeholders up to date. After each steps phase report will be made which is used to inform the executive team of the progress. 
  
 
 ### 1.3 Defining and Interface 
-Defining is, that game has to work in web browser and game has to be at least in english. Defining external factors are: time and projectrooms are not available. Possible interfaces could be for example teaching teachers to use game, but this will be not be done.
+Defining is, that game has to work in web browser and game has to be at least in English. Defining external factors are: time and projectrooms are not available. Possible interfaces could be for example teaching teachers to use game, but this will be not be done.
 
 
 ### 1.4 Permissions
