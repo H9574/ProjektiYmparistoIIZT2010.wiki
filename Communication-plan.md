@@ -13,7 +13,7 @@ Original! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
 * Matti Mieskolainen
 * Marko Rintamäki (NarsuMan)
 * Paavo Nelimarkka
-  3.	The mandate representative:
+  3.	The Clients:
 * Niilo Kuokkanen
 * Eila-Marjatta Rahunen 
   4.	Another:
@@ -50,9 +50,9 @@ With inside communication and outside information are used:
 
 Communication with supervisiors are used email and verbal communication on Mondays and Thursdays, when are tutorials for projects. All important information is to be told to supervisiors with these channels.
 
-#	Communication with client
+#	Communication with clients
 
-Projektiryhmän ja toimeksiantajan edustajien välisessä viestinnässä ovat keskeisessä asemassa [erilaiset kokoukset ja tapaamiset]. Näistä säännöllisiä ovat johtoryhmän kokoukset, joihin esityslistan valmistelee projektipäällikkö. Edellisten lisäksi käytetään ensisijaisena viestintäkanavana [sähköpostia] ja toissijaisena [puhelinta]. Kaikista projektia koskevista dokumenteistä lähettää projektisihteeri sähköpostitse kopiot toimeksiantajan edustajille. Juoksevissa asioissa toimeksiantajan puolesta vastaa [nn] ja projektin hallinnosta [yy].
+Communication with clients take place through to supervisiors or by email or by in verbal communication on meetings with them.
 
 #       Outside informing
 
