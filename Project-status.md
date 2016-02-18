@@ -1,3 +1,8 @@
+## 15.2.2016
+
+  * Translating is still not ready with no important documents
+  * Mockup was succesful, answers are in Trello
+
 ## 11.2.2016
 
   * Mockup is ready
