@@ -11,27 +11,27 @@
 
 ## 1.2.2016
 
-  * Vaatimusmäärittelyyn tehty sidosryhmät, asikasprofiilit, käyttäjäpolku
-  * Hannele Tyrväinen, lääkkeiden asiantuntija
-  * Seuraavaksi pelisuunnitelmia ja mock versio asiakkaalle parhaasta ideasta
+  * Requirements specification now includes stakeholders, customer profiles and user case.
+  * Hannele Tyrväinen, medicine expert
+  * Plan for the game and mockup version of it for the client.
 
 ## 28.1.2016
 
-  * Kysymysten kääntäminen englanniksi
-  * Asiakkaan haastattelu ja tarkka tehtävän kuvaus
-  * Seuraavaksi alueen rajaus peliä varten
+  * Translate the questions to English.
+  * Client interview and accurate specification for the task.
+  * Defining the game.
 
 ## 25.1.2016
 
-  * Tehtiin Riskianalyysi, Ryhmäesittely, Ryhmännimi ja Trelloon suunniteltiin kysymykset.
-  * Tällä hetkellä hiotaan kysymyksiä ja valmistellaan asiakasprofiilit ja selvitetään sidosryhmät 
-  * Seuraavaksi käännetään kaikki materiaali englanniksi
+  * We made risk analysis, introduction of the team, team name and added the questions to Trello.
+  * Adding finishing touches to the questions, making user cases and figuring out our stakeholders.
+  * Next up is translating all the materials to English.
 
 ## 21.1.2016
 
-  * Avattiin ryhmille kommunikointi Trelloon ja Slackiin
+  * Opened communication channels for the team in Slack and Trello.
   * Githubiin alustavasti tehtävänjakoa ja sopimuksia
-  * Gant kaavio
+  * Gantt diagram
   * Seuraavaksi päätetään ryhmälle nimi ja viimeistellään Githubiin tiedostoja, tehtävän jakoa ja suunnitelmia, haastattelu suunnitelma 
   * Maanantaina mennään tapaamaan asiakasta ja luodaan pikaiset suunnitelmat minkä tyyppinen peli voisi olla ja tarkempaa tiedostelua asiasta torstaina
 
