@@ -71,6 +71,7 @@ This will be done each Monday.
 ### 4.8 Abort criteria of project
 We can’t have any because we have to produce some kind of game or we fail. 
 ## 5 Communication and monitoring the progress
+[communication plan](communication-plan)
 We work in room 322b and we will be communicating through email, Whatsapp, Slack and Trello. Meetings and reporting will happen Monday mornings. 
 ## 6 End of the project
 ### 6.1 Handing over the end product and deployment
