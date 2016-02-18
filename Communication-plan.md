@@ -39,18 +39,22 @@ Inside communication means in this context communication inside the group. Its p
 
 With Hönö project's inside communication is used formal and not-formal channels. The group meets on Mondays for week meeting, where next works for the week are planed and last week works are checked. All documents and works are saved in Trello, where everyone from the group can see them and is supposed to monitor them. If something important comes up, everyone makes sure that the whole group knows this information.
 
-Sekä sisäisen että ulkoisen viestinnän tukena käytetään lisäksi seuraavia apuvälineitä:
--	?
+With inside communication and outside information are used:
+-	Trello
+-       Github
+-       Email
+-       Whatsup
+-       Verbal and written communication
 
-#	Viestintä ohjaajien kanssa
+#	Communication with supervisiors
 
-Projektiryhmän ja ohjaajien välisen viestinnän tehtävä on mahdollistaa ohjaajille esteetön ja täydellinen projektin seuranta ja sitä kautta antaa heille riittävät resurssit tukea projektin etenemistä. Keskeisimpiä viestintäkanavia tulee olemaan sähköpostitse ja hihasta nykäisemällä sekä maanantaisin ja torstaisin ohjaajapalaverit jonkun ohjaajista kanssa. Kaikista keskeisistä projektiin liittyvistä tapahtumista tiedotetaan ohjaajille ainakin yhdellä edellä mainituista kanavista.
+Communication with supervisiors are used email and verbal communication on Mondays and Thursdays, when are tutorials for projects. All important information is to be told to supervisiors with these channels.
 
-#	Viestintä toimeksiantajan edustajien kanssa
+#	Communication with client
 
 Projektiryhmän ja toimeksiantajan edustajien välisessä viestinnässä ovat keskeisessä asemassa [erilaiset kokoukset ja tapaamiset]. Näistä säännöllisiä ovat johtoryhmän kokoukset, joihin esityslistan valmistelee projektipäällikkö. Edellisten lisäksi käytetään ensisijaisena viestintäkanavana [sähköpostia] ja toissijaisena [puhelinta]. Kaikista projektia koskevista dokumenteistä lähettää projektisihteeri sähköpostitse kopiot toimeksiantajan edustajille. Juoksevissa asioissa toimeksiantajan puolesta vastaa [nn] ja projektin hallinnosta [yy].
 
-#Viestintä ulkopuolisten kanssa
+#       Outside informing
 
 Viestinnässä ulkopuolisten kanssa käytetään projektiryhmäläisten omaa harkintaa.  Osalle ulkopuolisista sidosryhmistä (muut projektit, osa laitoksen henkilökunnasta) on mahdollisuus viestiä [LN keskustelutietokannan] avulla. Lisäksi ulkopuolisille sidosryhmille on tarjolla informaatiota X projektin www sivustossa.
 
