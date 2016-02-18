@@ -47,7 +47,8 @@ The Agreement includes the following attachments:
 * Attachment 1: Project Plan
 * Attachment 2: Composition of the Project Management Team
 In the event of any conflict between the Agreement and its attachments, the present Agreement shall take precedence, followed by the attachments in numerical order, from smallest to largest number.
-## 17 SIGNATURES AND DATE
+
+ ## 17 SIGNATURES AND DATE
 This Agreement shall become effective upon signing by both Contracting Parties. Two identical copies of the Agreement have been made, one for each Contracting Party.
 		
 Jyväskylä University of Applied Sciences
