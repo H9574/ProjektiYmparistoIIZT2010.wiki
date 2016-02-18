@@ -33,10 +33,12 @@ With project related written communication is used:
 * Github
 * In some cases Whatsup and email
 Dokumenttien elektroninen tallennusmuoto määritellään tarkemmin erityisessä dokumentointisuunnitelmassa. 
-#	Sisäinen viestintä
+#	Inside communication
 
-Sisäisellä viestinnällä tarkoitetaan tässä viestintää projektiryhmän sisällä. Sen tavoitteena on välittää projektiin liittyvää informaatiota kaikille ryhmän jäsenille ja näin tukea ryhmän yhteistyötä ja edesauttaa ryhmän identiteetin muodostumista. Lisäksi sisäinen viestintä toimii kaiken ulkoisen viestinnän perustana.
-X projektin sisäisessä viestinnässä käytetään sekä formaaleja että epävirallisia kanavia. Projektiryhmä kokoontuu [maanantaiaamuisin] viikkopalaveriin, jossa suunnitellaan tulevan viikon tehtävät sekä käydään läpi edellisen viikon tapahtumat. [Projektipäällikkö valmistelee viikkopalaverin esityslistan ja kirjoittaa palaverin pohjalta viikkosuunnitelman, joka asetetaan Trelloon ja ilmoitustaululle.]  Muutoinkin kaikki projektiin liittyvä dokumentaatio säilytetään [dokumenttitietokannassa], jota ryhmäläisten tulee aktiivisesti seurata. Sihteeri tiedottaa kaikista merkittävistä tapahtumista ryhmän jäsenille ja kirjoittaa niistä muistion. 
+Inside communication means in this context communication inside the group. Its purpose is to convey information to everyone in the group and this way support teamwork and help with creating the group's identity. Also inside communication is basis for outside informing.
+
+With Hönö project's inside communication is used formal and not-formal channels. The group meets on Mondays for week meeting, where next works for the week are planed and last week works are checked. All documents and works are saved in Trello, where everyone from the group can see them and is supposed to monitor them. If something important comes up, everyone makes sure that the whole group knows this information.
+
 Sekä sisäisen että ulkoisen viestinnän tukena käytetään lisäksi seuraavia apuvälineitä:
 -	?
 
