@@ -60,7 +60,7 @@ Change management will be handled with Github and Trello.
 ### 4.3 Documentation 
 Documents are saved to Trello and school computers. Everyone is responsible of their own documents. They are given by democracy to each individual. 
 ### 4.4 Risk management 
-Risk management is documented: https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Risk-planning
+Risk management is documented: [Risk planning](Risk-planning)
 The document will be included with document plan. 
 ### 4.5 The review 
 The review will be done shortly every Monday morning when everyone is present. 
