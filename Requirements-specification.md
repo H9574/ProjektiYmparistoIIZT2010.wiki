@@ -207,9 +207,9 @@ There will be:
 
 ### Useable
 
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
+  * What to concern?
+  * Clients' wishes?
+  * Technical reguirements, that's need to be concernet?
 
 # Prototype
 
