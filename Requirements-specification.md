@@ -173,8 +173,8 @@ There will be:
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
+|YVA0001| The game must work on internet | technical | "ASAP"-tuotantotiimi | P1 |
+|YVA0002| The game must work on smartphone | totetutus |  "ASAP"-tuotantotiimi | P5 |
 |YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
 |YVA0004| moi | Tekninen | "ASAP"-tuotantotiimi | P1 |
 
@@ -186,7 +186,7 @@ There will be:
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAT0001| identify connection between the drug and its active ingredient | functional |  | P1 |
 |VAT0002| drug calculation | functional |   | P1 |
-|VAT0003| User can change his/hers password | functional |  | P3 |
+|VAT0003| User can change his/hers password | functional |  | P5 |
 |VAT0004|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
 |VAT0005|  | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
 
@@ -199,9 +199,9 @@ There will be:
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus |  | P1 |
+|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |   | P5 |
+|VAL0203| User's information is secret. | security |   | P5 |
 
   * How to read: P1 = Most important, P3 = Essential, P5 = Worth of mention
 
