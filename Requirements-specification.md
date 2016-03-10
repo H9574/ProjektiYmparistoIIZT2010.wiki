@@ -225,8 +225,6 @@ There will be:
    * [Real life example](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
 
 
-
-
 ### Class proposal
 
   * Yleensä osa tarkempaa suunnittelua
@@ -283,6 +281,8 @@ Example
 
 
 ### Prioritization
+
+  * How to read: 1 = Most important, 3 = Essential, 5 = Worth of mention
 
 #### Level 1: Coding
 | Name | Description | Responsible | Priority | 
