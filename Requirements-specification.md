@@ -288,9 +288,9 @@ Example
 | Name | Description | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|
 |Game programming| Programming the main game | Ville | 1 |
-|User interface|  | Everyone | 3 |
 |Server|  | Everyone | 2 |
 |Linking database|  | Jesse | 2 |
+|User interface|  | Everyone | 3 |
 
 #### Level 2: Database
 | Name | Description | Responsible | Priority | 
