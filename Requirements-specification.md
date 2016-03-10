@@ -267,6 +267,17 @@ There will be:
 
 ##  Release plan and prioritizing
 
+### Level 1: Coding
+| Name | Description | Responsible | Priorite | 
+|:-----:|:-----:|:-----:|:-----:|
+|Game programming| Programming the main game | Ville | 1 |
+|User interface|  | Everyone | 3 |
+|Server| User's information is secret. | Everyone | 2 |
+|Linking database| User's information is secret. | Jesse | 2 |
+
+
+
+
 [Check Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
 [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
 
