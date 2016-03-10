@@ -267,17 +267,6 @@ There will be:
 
 ##  Release plan and prioritizing
 
-### Level 1: Coding
-| Name | Description | Responsible | Priorite | 
-|:-----:|:-----:|:-----:|:-----:|
-|Game programming| Programming the main game | Ville | 1 |
-|User interface|  | Everyone | 3 |
-|Server| User's information is secret. | Everyone | 2 |
-|Linking database| User's information is secret. | Jesse | 2 |
-
-
-
-
 [Check Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
 [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
 
@@ -293,8 +282,44 @@ Example
   *     
 
 
-### Priorization
+### Prioritization
 
+#### Level 1: Coding
+| Name | Description | Responsible | Priority | 
+|:-----:|:-----:|:-----:|:-----:|
+|Game programming| Programming the main game | Ville | 1 |
+|User interface|  | Everyone | 3 |
+|Server|  | Everyone | 2 |
+|Linking database|  | Jesse | 2 |
+
+#### Level 2: Database
+| Name | Description | Responsible | Priority | 
+|:-----:|:-----:|:-----:|:-----:|
+|Database|  | Jesse and everyone else in database group | 2 |
+
+#### Level 4: Content
+| Name | Description | Responsible | Priority | 
+|:-----:|:-----:|:-----:|:-----:|
+|Questions| Questions and task for the game. | Kalle, Sanna and everyone | 1 |
+|Drug description|  | Kalle and everyone | 2 |
+|Data collection|  | Niilo Kuokkanen | 2 |
+|Appearance of the drug| Photos of the existing medicines. | Medical students | 3 |
+|Appearance of the medicine cabinet|  | Medical students | 5 |
+
+#### Level 5: Graphics/Animation
+| Name | Description | Responsible | Priority | 
+|:-----:|:-----:|:-----:|:-----:|
+|Drawing| Programming the main game | Sanna and Kalle (ja Ville) | 1 |
+|Design|  | Kalle ja Ville | 1 |
+|Animation|  | Sanna ja everyone | 3 |
+|Formatting|  | Everyone | 4 |
+
+#### Level 5: Music/Soundtrack
+| Name | Description | Responsible | Priority | 
+|:-----:|:-----:|:-----:|:-----:|
+|Sound effect| Sounds for  | ? | 1 |
+|Soundtrack for game|  | ? | 2 |
+|Soundtrack for animations|  | ? | 2 |
 
 ## Standards
 
