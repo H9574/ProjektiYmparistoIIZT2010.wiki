@@ -39,7 +39,16 @@ coming soon.
 
   * Niilo Kuokkanen 0400-976744
   * Eila-Marjatta Rahunen 040-7230326
-  
+
+### Student consultants
+
+  * Haoliang Sun, SNP13S, H2248@student.jamk.fi
+  * Li Qingyu, SNP13S, H2221@student.jamk.fi
+  * di yang, SNP13S, H2196@student.jamk.fi
+  * Haoliang Sun, SNP13S, H2248@student.jamk.fi
+  * Mavis Barden, SNS15, K2198@student.jamk.fi
+  * Akuroma Roseline, SNS15, K2196@student.jamk.fi
+  * Mohammadmeisam Tavakolipanah, H2314@student.jamk.fi
 
 ### Distributor
 
