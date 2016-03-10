@@ -288,38 +288,38 @@ Example
 | Name | Description | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|
 |Game programming| Programming the main game | Ville | 1 |
-|Server|  | Everyone | 2 |
-|Linking database|  | Jesse | 2 |
+|Server| Getting everything to work on the web | Everyone | 2 |
+|Linking database| Getting right information to right place. | Jesse | 2 |
 |User interface|  | Everyone | 3 |
 
 #### Level 2: Database
 | Name | Description | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|
-|Database|  | Jesse and everyone else in database group | 2 |
+|Database| Placing all the data to same place | Jesse and everyone else in database group | 2 |
 
 #### Level 4: Content
 | Name | Description | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|
 |Questions| Questions and task for the game. | Kalle, Sanna and everyone | 1 |
-|Drug description|  | Kalle and everyone | 2 |
-|Data collection|  | Niilo Kuokkanen | 2 |
+|Drug description| Correct descriptions for the drugs | Kalle and everyone | 2 |
+|Data collection| Getting necessary data for the game | Niilo Kuokkanen | 2 |
 |Appearance of the drug| Photos of the existing medicines. | Medical students | 3 |
-|Appearance of the medicine cabinet|  | Medical students | 5 |
+|Appearance of the medicine cabinet| What medicine cabinet contains | Medical students | 5 |
 
 #### Level 5: Graphics/Animation
 | Name | Description | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|
 |Drawing| Programming the main game | Sanna and Kalle (ja Ville) | 1 |
-|Design|  | Kalle ja Ville | 1 |
-|Animation|  | Sanna ja everyone | 3 |
-|Formatting|  | Everyone | 4 |
+|Design| What kind of theme we want for the game | Kalle ja Ville | 1 |
+|Animation| Getting moving things to the screen | Sanna ja everyone | 3 |
+|Formatting| Using correct format for images/animation | Everyone | 4 |
 
 #### Level 5: Music/Soundtrack
 | Name | Description | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|
-|Sound effect| Sounds for  | ? | 1 |
-|Soundtrack for game|  | ? | 2 |
-|Soundtrack for animations|  | ? | 2 |
+|Sound effect| Sound for specific actions performed in the game | ? | 1 |
+|Soundtrack for game| What kind of music we will use for the game in general | ? | 2 |
+|Soundtrack for animations| Animation specific soundtrack | ? | 2 |
 
 ## Standards
 
