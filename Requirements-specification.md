@@ -232,7 +232,6 @@ There will be:
 
   * Tunnistetut luokkaehdokkaat
 
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
 ### Class Diagram
 
@@ -309,8 +308,8 @@ Example
 #### Level 5: Graphics/Animation
 | Name | Description | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|
-|Drawing| Programming the main game | Sanna and Kalle (ja Ville) | 1 |
-|Design| What kind of theme we want for the game | Kalle ja Ville | 1 |
+|Drawing| Drawing the images for the game | Sanna and Kalle (ja Ville) | 1 |
+|Design| What kind of graphical theme we want for the game | Kalle ja Ville | 1 |
 |Animation| Getting moving things to the screen | Sanna ja everyone | 3 |
 |Formatting| Using correct format for images/animation | Everyone | 4 |
 
