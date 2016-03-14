@@ -10,6 +10,7 @@
 ## 7.3.2016
 
   * Starting project, what everyone does and when
+  * Prioritizing is ready
 
 ## 18.2.2016
 
