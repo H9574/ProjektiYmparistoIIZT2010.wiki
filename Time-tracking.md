@@ -2,7 +2,8 @@
 
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
-| Omanimi | 1.1.2016 | 0 h | esimerkki |
+| Making MockUp | 1.2.2016 | 0 h | First version of MockUp with FluidUI |
+| Making MockUp | 8.2.2016 | 0 h | Second version of MockUp with NinjaMock |
 | Total | =  | 0/100 h | Estimated total: 100 h |
 
 ## Ellinoora Aurasmaa
