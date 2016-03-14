@@ -1,3 +1,21 @@
+## 14.3.2016
+
+  * Making questions and pictures
+
+## 10.3.2016
+
+  * GANTT is ready, problems with putting in documentation
+  * Timetable is ready
+
+## 7.3.2016
+
+  * Starting project, what everyone does and when
+
+## 18.2.2016
+
+  * Making Documentation
+  * Mieskolainen checked our documents, GANTT, timetable and prioritizing are missing 
+
 ## 15.2.2016
 
   * Translating is still in progress with non-essential documents
