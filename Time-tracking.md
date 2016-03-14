@@ -2,8 +2,9 @@
 
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
-| Making MockUp | 1.2.2016 | 0 h | First version of MockUp with FluidUI |
-| Making MockUp | 8.2.2016 | 0 h | Second version of MockUp with NinjaMock |
+| Making MockUp + pictures | 1.2.2016 | 2 h | First version of MockUp with FluidUI |
+| Making MockUp | 8.2.2016 | 1 h | Second version of MockUp with NinjaMock |
+| Drawing medical cabinet | 12.3.2016 | 2 h | Second version of MockUp with NinjaMock |
 | Total | =  | 0/100 h | Estimated total: 100 h |
 
 ## Ellinoora Aurasmaa
