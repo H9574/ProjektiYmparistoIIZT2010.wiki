@@ -4,14 +4,14 @@ In this document we describe project "Project Hönö” background, goals, tasks
 
 
 ### 1.1 Background and starting points 
-Team Hönö developes game for nursing students. Project will be made in JAMK university of applied sciences in Systemproject course. 
+Team Hönö develops a game for nursing students. Project will be made in JAMK University of Applied Sciences in System Project course. 
 
 ### 1.2 Objectives and tasks
-Objective is to make a game for nursing students, that they can use for learning drugs and drug calculations. The game will be developed mainly with team in group rooms. Project team's task is to keep all stakeholders up to date. After each steps phase report will be made which is used to inform the executive team of the progress. 
+Objective is to make a game for nursing students, that they can use for learning drugs and drug calculations. The game will be developed mainly with team in group rooms. Project team's task is to keep all stakeholders up to date. After each step phase report will be made which is used to inform the executive team of the progress. 
  
 
 ### 1.3 Defining and Interface 
-Defining is, that game has to work in web browser and game has to be at least in English. Defining external factors are: time and projectrooms are not available. Possible interfaces could be for example teaching teachers to use game, but this will be not be done.
+Defining is, that game has to work in web browser and game has to be at least in English. Defining external factors are: time and project rooms are not available. Possible interfaces could be for example teaching teachers to use game, but this will be not be done.
 
 
 ### 1.4 Permissions
@@ -23,7 +23,7 @@ Project plan will be easy to read and will not require technical vocabulary.
 
 ## 2 Project organization
 ### 2.1 Presentation of organization 
-There are five students  of JAMK in project organization. 
+There are five students of JAMK in project organization. 
 * Sanna Räisänen – Project manager
 * Jesse Valjakka – Database manager
 * Ellinoora Aurasmaa - Secretary
