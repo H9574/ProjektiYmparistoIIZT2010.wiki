@@ -12,7 +12,7 @@
 
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
-| Meetings | --- | 32 h | Monday and Thursday classes |
+| Meetings | --- | 35 h | Monday and Thursday classes |
 | Finding information | 13.3.2016 | 3 h | Finding information about medicines brand names and sound effect legality |
 | Total | =  | 0/100 h | Estimated total: 100 h |
 
