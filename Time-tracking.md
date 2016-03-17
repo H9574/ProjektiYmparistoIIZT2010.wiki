@@ -2,6 +2,7 @@
 
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
+| Meetings | --- | 47 h | Monday and Thursday classes |
 | Making MockUp + pictures | 1.2.2016 | 2 h | First version of MockUp with FluidUI |
 | Making MockUp | 8.2.2016 | 1 h | Second version of MockUp with NinjaMock |
 | Drawing medical cabinet | 12.3.2016 | 2 h | Drawing pictures and buttons |
@@ -11,6 +12,7 @@
 
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
+| Meetings | --- | 29 h | Monday and Thursday classes |
 | Finding information | 13.3.2016 | 3 h | Finding information about medicines brand names and sound effect legality |
 | Total | =  | 0/100 h | Estimated total: 100 h |
 
@@ -18,6 +20,7 @@
 
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
+| Meetings | --- | 47 h | Monday and Thursday classes |
 | Content | ? | 3 h | Questions |
 | Total | =  | 0/100 h | Estimated total: 100 h |
 
@@ -25,6 +28,7 @@
 
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
+| Meetings | --- | 45 h | Monday and Thursday classes |
 | Omanimi | 1.1.2016 | 0 h | esimerkki |
 | Total | =  | 0/100 h | Estimated total: 100 h |
 
@@ -32,5 +36,6 @@
 
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
+| Meetings | --- | 32 h | Monday and Thursday classes |
 | ??? | ??? | 1 h | Photos, thinking |
 | Total | =  | 0/100 h | Estimated total: 100 h |
