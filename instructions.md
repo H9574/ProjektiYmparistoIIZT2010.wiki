@@ -8,21 +8,21 @@ MedGame is made by TeamHönö. MedGame is made in JAMK’s system project course
 
 There are four students of JAMK in project organization.
 
-Sanna Räisänen – Project manager/programmer
-Jesse Valjakka – Database/programmer
-Ellinoora Aurasmaa – Secretary/chairman
-Kalle Rantala – Analyst/programmer
+* Sanna Räisänen – Project manager/programmer
+* Jesse Valjakka – Database/programmer
+* Ellinoora Aurasmaa – Secretary/chairman
+* Kalle Rantala – Analyst/programmer
 
 ##Executive team
 
-Matti Mieskolainen
-Marko Rintamäki
-Paavo Nelimarkka
+* Matti Mieskolainen
+* Marko Rintamäki
+* Paavo Nelimarkka
 
 ##Client representatives
 
-Niilo Kuokkanen
-Eila-Marjatta Rahunen
+* Niilo Kuokkanen
+* Eila-Marjatta Rahunen
 
 ##System requirements 
 
