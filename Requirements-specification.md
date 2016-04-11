@@ -1,15 +1,6 @@
 # Document
 
-## Message from NarsuMan
-"Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
-
-tv:NarsuMan"
-
-
-
 ## Requirements specification 
-
-Document version number  X.Y
 
 ### Classification
 
@@ -44,7 +35,7 @@ coming soon.
 
   * Haoliang Sun, SNP13S, H2248@student.jamk.fi
   * Li Qingyu, SNP13S, H2221@student.jamk.fi
-  * di yang, SNP13S, H2196@student.jamk.fi
+  * Di Yang, SNP13S, H2196@student.jamk.fi
   * Haoliang Sun, SNP13S, H2248@student.jamk.fi
   * Mavis Barden, SNS15, K2198@student.jamk.fi
   * Akuroma Roseline, SNS15, K2196@student.jamk.fi
@@ -98,42 +89,36 @@ coming soon.
 
 ## Service Domain areas
 
-The prototype of the game will be run in a browsers. This means that most of the HTML5 compatible browsers will likely be usable. Game should work, as is from desktop computers to mobile devices.
+The prototype of the game will be run in a browser. This means that most of the HTML5 compatible browsers will likely be usable. Game should work as is, from desktop computers to mobile devices.
 
 The sectors will circulate among database access for retrieving data to locally saving data in a target device. Also the code base for the database and to the running application is required.
 
 There will be:
-* a settings/configure panel
+* a settings/configuration panel
 * the game panel
 * end of the game panels
-* statistic panel
+* statistics panel
 
 ## Features
-
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Profile
 
   * Signing in
-  * Chancing password
-  * Changing settings
-  * Test if you can break it
-  
+  * Changing password
+  * Changing settings  
 
 ### Game
 
   * Choose right medicine
   * Don't kill the patient
   * Medicine calculations
-  * look and symbols of medicines
-  * explonation if wrong medicine
+  * Appearance and symbols of medicines
+  * Explanation if wrong medicine chosen
 
 ### Scores
 
-  * General Success in learning
-  * To be able to compare ones own progress to others
+  * General success in learning
+  * To be able to compare one's own progress to others'
   
 
 ### Database
@@ -141,8 +126,8 @@ There will be:
   * Has descriptions about medicines
   * Update possibilities 
   * Generating questions
-  * recover passwords
-  * delete profiles etc.
+  * Recover passwords
+  * Delete profiles etc.
   
 ## Use Cases
 
@@ -150,33 +135,9 @@ There will be:
 
 ![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/Kayttotapaukset.PNG)
 
-### Käyttötapaus 1
-
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 2
-
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 3
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
 ## Risks
 
    * [Risk planning](https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Risk-planning)
-
-| Requirement ID | Description | Type | Section | Resbonsible | Prioritet | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Increase user activity, example exercise | - | P1 |
-|RISK002| Availability of the service is reduced during heavy load | Functional |  | P5 |
-|RISK003| Weak network effect of use of the service | Functional | - | P3 |
-
-  * How to read: P1 = Most important, P3 = Essential, P5 = Worth of mention
 
 ## Technical Requirements
 
