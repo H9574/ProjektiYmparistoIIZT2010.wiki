@@ -141,45 +141,30 @@ There will be:
 
 ## Technical Requirements
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| The game must work on internet | technical | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| The game must work on smartphone | totetutus |  "ASAP"-tuotantotiimi | P5 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
-|YVA0004| moi | Tekninen | "ASAP"-tuotantotiimi | P1 |
+| Requirement ID | Description | Type | Responsibility | Priority | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+|YVA0001| The game must work on the internet | Technical |  | P1 |
+|YVA0002| The game must work on smartphones | Technical |  | P5 |
 
 * How to read: P1 = Most important, P3 = Essential, P5 = Worth of mention
 
 ## Functional Requirements
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001| identify connection between the drug and its active ingredient | functional |  | P1 |
-|VAT0002| drug calculation | functional |   | P1 |
-|VAT0003| User can change his/hers password | functional |  | P5 |
-|VAT0004|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0005|  | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
+| Requirement ID | Description | Type | Responsibility | Priority | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+|VAT0001| Identify the connection between the drug and its active ingredient | functional |  | P1 |
+|VAT0002| Drug dosage calculations | Functional |   | P1 |
+|VAT0003| User can change their password | Functional |  | P5 |
 
  * How to read: P1 = Most important, P3 = Essential, P5 = Worth of mention
 
-
 ## Non-Functional Requirements
 
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Requirement ID | Description | Type | Responsibility | Priority |  
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus |  | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |   | P5 |
-|VAL0203| User's information is secret. | security |   | P5 |
+|VAL0201| User's information is kept secret. | Security |   | P5 |
 
   * How to read: P1 = Most important, P3 = Essential, P5 = Worth of mention
-
-### Useable
-
-  * What to concern?
-  * Clients' wishes?
-  * Technical reguirements, that's need to be concernet?
 
 # Prototype
 
@@ -238,7 +223,7 @@ There will be:
 [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
 
 
-Functionalities and implementation oreder
+Functionalities and implementation order
 Coming soon
 
 Example
