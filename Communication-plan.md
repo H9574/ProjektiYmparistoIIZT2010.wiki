@@ -16,7 +16,7 @@ Original! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
   3.	The Clients:
 * Niilo Kuokkanen
 * Eila-Marjatta Rahunen 
-  4.	Another:
+  4.	Other:
 * Hannele Tyrväinen
 * N4S
 * Other teams
@@ -24,9 +24,9 @@ Original! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
 
 #	General communication channels
 
-Anarkianeuvosto (Group Hönö alias H) is using for communication next channels: telephone, email, Whatsapp, Trello and naturally different kind of verbal and written communication channels. 
+Team Hönö is using the following channels for communication: telephone, email, Whatsapp, Trello and naturally different kinds of verbal and written communication channels. 
 # Models used with written communication
-With project related written communication is used:
+With project-related written communication is used:
 * The document models
 * JAMK's report model
 * Trello
