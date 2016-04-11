@@ -16,6 +16,8 @@
 | Meetings | --- | 35 h | Monday and Thursday classes |
 | Finding information | 13.3.2016 | 3 h | Finding information about medicines brand names and sound effect legality |
 | Programming | 21.3.2016 | 2,5 h | Making regular expressions and writing email |
+| User manual | 8.4.2016 | 3h | Writing user manual with Pertti the pony |
+| User manual | 10.4.2016 | 1h | Writing user manual |
 | Total | =  | 0/100 h | Estimated total: 100 h |
 
 ## Kalle Rantala
