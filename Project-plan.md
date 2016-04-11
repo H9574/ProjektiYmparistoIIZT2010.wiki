@@ -7,19 +7,19 @@ In this document we describe project "Project Hönö” background, goals, tasks
 Team Hönö develops a game for nursing students. Project will be made in JAMK University of Applied Sciences in System Project course. 
 
 ### 1.2 Objectives and tasks
-Objective is to make a game for nursing students, that they can use for learning drugs and drug calculations. The game will be developed mainly with team in group rooms. Project team's task is to keep all stakeholders up to date. After each step phase report will be made which is used to inform the executive team of the progress. 
+The objective is to create a game for nursing students, that they can use for learning drugs and drug calculations. The game will be developed mainly by the team in group rooms. The project team's task is to keep all stakeholders up to date. After each step phase report will be made which is used to inform the executive team of the progress. 
  
 
-### 1.3 Defining and Interface 
-Defining is, that game has to work in web browser and game has to be at least in English. Defining external factors are: time and project rooms are not available. Possible interfaces could be for example teaching teachers to use game, but this will be not be done.
+### 1.3 Defining and interface 
+Defining requirements of the game are that game has to work in web browser and game has to be at least in English. Defining external factors are: time and availability of the project rooms. Possible interfaces could be for example instructing teachers to use the game, but this will be not be done.
 
 
 ### 1.4 Permissions
-Rights of the parties are defined in project contract. 
+Rights of the parties are defined in the project contract. 
 
 
-### 1.5 Terms and Definitions
-Project plan will be easy to read and will not require technical vocabulary.
+### 1.5 Terms and definitions
+The project plan will be easy to read and will not require technical vocabulary.
 
 ## 2 Project organization
 ### 2.1 Presentation of organization 
@@ -40,15 +40,15 @@ Client representatives:
 * Eila-Marjatta Rahunen
 
 ### 2.2  Responsibilities and process of decision making
-Team is democratic. Responsibilities are told in part 2.1. 
-## 3 Timeline of project
+The team is democratic. Responsibilities are described in section 2.1. 
+## 3 Timeline of the project
 [Timetable](project-timetable)
 ### 3.1 Partitioning and phasing
 
-Partitioning and phasing will  be done on weekly basis because we don’t know the future. 
+Partitioning and phasing will be done on weekly basis because we don’t know the future. 
 
 ## 4 Quality control
-Quality control is done weekly and in end of the project we will do final quality check. Document standards are provided by teachers. We will be using PHP 5.X. Documentation tools are Word, Trello, Github, Slack, Mockup. For visualization we use Paint and Gimp. 
+Quality control is done weekly and at the end of the project we will do a final quality check. Document standards are provided by teachers. We will be using PHP 5.X. Documentation tools are Word, Trello, Github, Slack, Mockup. For visualization we use Paint and Gimp. 
 
 ### 4.1 Intermediate and end result approval. 
 Accepting will done by democracy. 
@@ -60,8 +60,8 @@ Change management will be handled with Github and Trello.
 ### 4.3 Documentation 
 Documents are saved to Trello and school computers. Everyone is responsible of their own documents. They are given by democracy to each individual. 
 ### 4.4 Risk management 
-Risk management is documented: [Risk planning](Risk-planning)
-The document will be included with document plan. 
+Risk management is documented in: [Risk planning](Risk-planning)
+The document will be included with the document plan. 
 ### 4.5 The review 
 The review will be done shortly every Monday morning when everyone is present. 
 ### 4.6 Filling documents for project plan
@@ -75,12 +75,12 @@ We can’t have any because we have to produce some kind of game or we fail.
 We work in room 322b and we will be communicating through email, Whatsapp, Slack and Trello. Meetings and reporting will happen Monday mornings. 
 ## 6 End of the project
 ### 6.1 Handing over the end product and deployment
-We give our product to customer and JAMK will take over. 
+We give our product to the customer and JAMK will take over. 
 ### 6.2 Archiving the documents
-Documents saved in Optima. Team Hönö will not be responsible anymore. 
+The documents are saved in Optima. Team Hönö will not be responsible anymore. 
 ### 6.3 End of the project
 Project will end 28.4.2016
 ### 6.4 Ending ceremony
 This will be decided by teachers later.  
 ### 6.5 End document
-This will be done before the last meeting with executive team. All the filling documents will be presented as attachment. 
+This will be done before the last meeting with the executive team. All the filling documents will be presented as attachments. 
