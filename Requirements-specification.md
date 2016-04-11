@@ -243,21 +243,21 @@ Example
 |:-----:|:-----:|:-----:|:-----:|
 |Game programming| Programming the main game | Ville | 1 |
 |Server| Getting everything to work on the web | Everyone | 2 |
-|Linking database| Getting right information to right place. | Jesse | 2 |
+|Linking the database| Getting right information to right place | Jesse | 2 |
 |User interface|  | Everyone | 3 |
 
 #### Level 2: Database
 | Name | Description | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|
-|Database| Placing all the data to same place | Jesse and everyone else in database group | 2 |
+|Database| Placing all the data to the same place | Jesse and everyone else in the database group | 2 |
 
 #### Level 4: Content
 | Name | Description | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|
-|Questions| Questions and task for the game. | Kalle, Sanna and everyone | 1 |
+|Questions| Questions and tasks | Kalle, Sanna and everyone | 1 |
 |Drug description| Correct descriptions for the drugs | Kalle and everyone | 2 |
 |Data collection| Getting necessary data for the game | Niilo Kuokkanen | 2 |
-|Appearance of the drug| Photos of the existing medicines. | Medical students | 3 |
+|Appearance of the drugs| Photos of the existing medicines | Medical students | 3 |
 |Appearance of the medicine cabinet| What medicine cabinet contains | Medical students | 5 |
 
 #### Level 5: Graphics/Animation
@@ -271,17 +271,11 @@ Example
 #### Level 5: Music/Soundtrack
 | Name | Description | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|
-|Sound effect| Sound for specific actions performed in the game | ? | 1 |
-|Soundtrack for game| What kind of music we will use for the game in general | ? | 2 |
-|Soundtrack for animations| Animation specific soundtrack | ? | 2 |
+|Sound effects| Sounds for specific actions performed in the game | ? | 1 |
+|Soundtrack for the game| What kind of music we will use for the game in general | ? | 2 |
+|Soundtrack for the animations| Animation-specific soundtrack | ? | 2 |
 
 ## Standards
-
-  * ISTQB
-  * IPMA
-  * etc..
-
-
 
 # References
 
