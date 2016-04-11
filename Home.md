@@ -19,5 +19,5 @@ Group H (Team Hönö) consists of Sanna Räisänen, Ellinoora Aurasmaa, Kalle Ra
 | [Project contract](project-contract) | | | | |
 | [Requirements specification](requirements-specification) | | | | |
 | [Technical documentation](technical-documentation) | | | | |
-| [Instructions](installation-guide) |Ellinoora | | | |
+| [Instructions](instructions) |Ellinoora | | | |
 | [Project checklist](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
