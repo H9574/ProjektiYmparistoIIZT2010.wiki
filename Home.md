@@ -4,6 +4,8 @@
 
 Group H (Team Hönö) consists of Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka and Ville Koivurova.
 
+[Try out our game!](https://medgame.herokuapp.com/)
+
 ![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/hono.png)
 
 | What | Who | Other information | Notes | 
