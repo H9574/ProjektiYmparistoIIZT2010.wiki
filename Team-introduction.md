@@ -10,8 +10,10 @@
 * Watches the clock
 
 ###Programmer/Code Monkey: Ville
-* Lead programmer
+* not with us anymore
 * Needs to be loved and cared for 
+##He was:
+* Lead programmer
 
 ###Analyst/Complainer: Kalle
 * Proofreader / Spell checker (Specially audits Sanna)
