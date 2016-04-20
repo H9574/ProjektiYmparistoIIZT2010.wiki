@@ -12,6 +12,7 @@
 ###Programmer/Code Monkey: Ville
 * not with us anymore
 * Needs to be loved and cared for 
+
 ##He was:
 * Lead programmer
 
