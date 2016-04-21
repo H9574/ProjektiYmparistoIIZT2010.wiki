@@ -39,6 +39,7 @@ TÄHÄN JOTAI HELVETIN ISOJA KUVIA JA PUNASIA NUOLIA SIT VALMIISTA HOMMASTA TY
 
 ##What if I forget my password?
 
+
 ##About your profile
 
 ##How to play
