@@ -15,25 +15,24 @@ The product's name is MedGame. The product aims to teach medical students about 
 We do not have any specific terms that need any explaining.
 ### 1.4		References
 [Communication plan](Communication-plan)
-https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Communication-plan
-Instructions
-https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/instructions
-Project contract
-https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Project-contract
-Project plan
-https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Project-plan
-Project status
-https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Project-status
-Project timetable
-https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Project-timetable
-Requirements specification
-https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Requirements-specification
-Risk planning
-https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Risk-planning
-Team introduction
-https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Team-introduction
-Time tracking
-https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Time-tracking
+
+[Instructions](instructions)
+
+[Project contract](Project-contract)
+
+[Project Plan](Project-plan)
+
+[Project Status](Project-status)
+
+[Project Timetable](Project-timetable)
+
+[Requirements specification](Requirements-specification)
+
+[Risk Planning](Risk-planning)
+
+[Team Introduction](Team-introduction)
+
+[Time Tracking](Time-tracking)
 
 
 ### 1.5		Overview of the document 
