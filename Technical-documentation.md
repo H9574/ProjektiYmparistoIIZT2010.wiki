@@ -5,55 +5,62 @@ Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. http://www.cs.tut
 Kiitokset alkuperäisen tekijöille!
 
 
-## 1.JOHDANTO
+## 1.Introduction
 Luku antaa yleiskuvan suunnittelusta.
-### 1.1		Tarkoitus ja kattavuus
-Esitetään dokumentin tarkoitus, miksi se on tehty ja mihin tarkoituk-seen ja kenelle se on tarkoitettu (oman firman toteutusporukka vai ali-hankkija vai kuka).
-Luetellaan, mitä asioita dokumentissa kuvataan; varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
-Määritetään suunnittelun kattavuus suhteessa määrittelyyn. Mikäli suunnittelu ei kata koko määrittelyä tulee se mainita tässä (eli mitä muita suunnitteluvaiheen dokumentteja on olemassa, esim. jos käyttö-liittymän tai tietokannan suunnittelu on irrotettu omiksi dokumenteik-seen).
-### 1.2		Tuote ja ympäristö
-Mainitaan tuotteen nimi, tarkoitus ja tavoitteet. Tuotteen toimintaym-päristö yleisesti: esimerkiksi PC, Windows98 ja lähiverkko.
-### 1.3		Määritelmät, merkintätavat ja lyhenteet 
-Selitetään aakkosjärjestyksessä sanat ja käsitteet, jotka eivät ole lukijal-le tuttuja, tai joiden voidaan ajatella tuottavan sekaannuksia erikoisella käytöllään tai jotka eivät yleisesti ole tiedossa. Nämä kannattaa esittää aakkosjärjestyksessä. Esim. ASCII-merkistöstä ilmoitetaan, onko se 7-bittinen (esim. ISO 10646) tai 8-bittinen (esim. ISO 8859-1).
-### 1.4		Viitteet
-Luetellaan viittaukset muihin lähteisiin (dokumentit, standardit, käsi-kirjat, tyyliohjeet, jne.) viitteen mukaan aakkosjärjestyksessä. Viitteistä ilmoitetaan nimi, versio, päiväys ja mistä ne ovat löydettävis-sä. Viitteiksi voidaan laittaa esimerkiksi:
+### 1.1		Purpose and coverage of this document
+This document is made for the client and to the people with interests towards our game. This document includes general description of the system, description of the architecture, information on the modules, list of possible external components, disregarded solutions and future development plans.
+### 1.2		The product and environment
+The product's name is MedGame. The product aims to teach medical students about medicine and drug calculation. The product works on a computer browser in a service called Heroku and it requires a web browser which supports HTML5.
+### 1.3		Definitions, notations and abbreviations 
+We do not have any specific terms that need any explaining.
+### 1.4		References
+Communication plan
+https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Communication-plan
+Instructions
+https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/instructions
+Project contract
+https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Project-contract
+Project plan
+https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Project-plan
+Project status
+https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Project-status
+Project timetable
+https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Project-timetable
+Requirements specification
+https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Requirements-specification
+Risk planning
+https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Risk-planning
+Team introduction
+https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Team-introduction
+Time tracking
+https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Time-tracking
 
-  * dokumentit, joihin on viitattu (esim. määrittely)
-  * dokumentit, jotka liittyvät systeemiin tai sen rakentamiseen
-  * lisätiedot
-  * (koodaus)tyyliohjeet. 
-  * Mikäli suunnittelu ei kata koko määrittelyä, se mainitaan tässä. Samalla selvitetään, mitä muita suunnitteluvaiheen dokumentteja on olemassa. 
-  * Esimerkiksi tietokannan tai käyttöliittymän suunnittelu on voitu irrot-taa omaksi dokumentikseen).
 
-### 1.5		Yleiskatsaus dokumenttiin 
+### 1.5		Overview of the document 
 
-Kohdassa kuvataan dokumentin rakenne, sisältö ja organisointi; mitä missäkin luvussa käsitellään. Tämä on tärkeää varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
-Mikäli ensimmäinen luku on kokonaisuudessaan samalla sivulla kuin tämä kohta (1.5 yleiskatsaus) tai se on kovin lyhyt, ei sitä tarvitse tässä kohdassa mainita, vaan voidaan aloittaa luvun 2 asioista.
-Kunkin luvun sisältöä kuvataan enemmän kuin mitä pelkkä sisällysluet-telon selaaminen kertoo.
-Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät järjestelmän pääosien luokkakaaviot.
+A general description of the system, overview of the architecture, information on the modules, list of possibly external components, disregarded solutions and future development plans.
 
-## 2.		JÄRJESTELMÄN YLEISKUVAUS
-Luvussa esitetään toteutettavan järjestelmän yleiskuvaus, johdatus asi-akkaan ympäristöön ja sovellusalueeseen.
+## 2.		Outline of the system
 
-### 2.1		Sovellusalueen kuvaus
-Kuvataan ympäristö, johon tuote tai järjestelmä liittyy. Esimerkiksi TUT:n opintotoimiston salivarausjärjestelmä.
 
-### 2.2		Järjestelmän liittyminen ympäristöönsä
+### 2.1		Description of the application environment
+The product is for the students to help in their study environment.
 
-Määritetään, mitä järjestelmä tässä ympäristössä tekee, ja käyttääkö kuvattu järjestelmä muita ohjelmia tai järjestelmiä, eli onko se jonkin suuremman järjestelmän osa.
+### 2.2		Integration of the product to the environment
 
-### 2.3		Laitteistoympäristö
+The product is designed to help the students to learn about medicine.
 
-Kuvataan laitteistoympäristö, jossa järjestelmä toimii. Esimerkiksi mitä oheislaitteita tarvitaan, mitä keskusyksiköltä odotetaan, mitä laitteiden ominaisuuksia ohjelma hyödyntää, mitkä laitteiston ominaisuudet ra-joittavat teknisiä ratkaisuja ja millaiset ovat liittymät muihin tietoko-neisiin.
+### 2.3		Hardware environment
 
-### 2.4		Ohjelmistoympäristö
+The user will need a computer and a mouse to use the product.
 
-Esitetään järjestelmän ohjelmistoympäristö tarkkoine versioineen: käyt-töjärjestelmä, kääntäjä, muut apuvälineet, tietokantaohjelmisto, tieto-liikenneohjelmisto, www-selain, liittymät muihin ohjelmistoihin ja so-velluksiin sekä muut laitteistossa yhtä aikaa ajettavat ohjelmat. Tarvit-taessa voidaan selittää myös kehitys- ja testausympäristö. 
+### 2.4		Software environment
 
-### 2.5		Toteutuksen keskeiset reunaehdot
+The product works on a web browser.
 
-Mainitaan tärkeät reunaehdot. Ne ovat usein asiakkaalta vaatimuksia.  Niitä voivat olla esimerkiksi toteutuslaitteisto, ohjelmisto, lait tai ase-tukset, vasteajat, kriittisyys, oikeellisuus, turvallisuus ja ohjelmointikie-li.
-Tässä voidaan mainita myös ohje dokumentin sekä koodin komment-tien, muuttujien ja funktioiden yms. kielisyydestä.
+### 2.5		Preconditions for the implementations
+
+The product does not have any preconditions.
 
 ### 2.6		Sopimukset ja standardit
 
@@ -61,10 +68,10 @@ Jos käytetään standardien ja/tai eri sopimusten mukaisia suunnittelu-menetelm
 Myös erilaiset direktiivit, viranomaismääräykset ja ohjeistot mainitaan, mikäli ne vaikuttavat suunnitteluun. Tässä ne voi mainita nimeltä ja kohdassa 1.5 esitetään koko lähde tarkasti.
 Otetaan kantaa myös projektin aineiston luottamuksellisuuteen mikäli siitä on aiheellista mainita. Luottamuksellisuuteen liittyviä asioita ovat esimerkiksi: jakelu, säilytys, vanhojen versioiden hävittäminen jne.
 
-## 3.		ARKKITEHTUURIN KUVAUS
+## 3.		Overview of the architectures
 
 Tämä on suunnitteludokumentin tärkein kohta. Luku sisältää asiat, jot-ka kaikkien järjestelmän toteutusta tekevien täytyy tietää ja ymmärtää. Luvussa kuvataan (perusteluineen) mm. suunnittelu¬periaatteet, tekno-logiavalinnat ja ohjelmiston arkkitehtuuri yleisesti.  Jaottelua alilukui-hin ei välttämättä kannata tehdä tässä esitetyllä tavalla, vaan kannattaa miettiä, mikä on kulloisessakin tapauksessa järkevin esitysjärjestys lu-vun asioille. Esimerkiksi kohdat 3.1 ja 3.2 kannattaa joskus yhdistää.
-### 3.1		Suunnitteluperiaatteet
+### 3.1		Planning principles
 Tässä kohdassa esitetään kehitettävän järjestelmän toteutuksen  ”pe-rusfilosofia”. Filosofia määrittelee mahdollisimman suppean ja yksin-kertaisen joukon peruskäsitteitä ja sääntöjä, joiden mukaan suunnittelu-päätöksiä nyt ja tulevaisuudessa tehdään. Peruskäsitteet ja säännöt voivat liittyä kohdan 3.2 arkkitehtuurikuvauksen joihinkin keskeisiin moduuleihin niin kiinteästi, että niiden kuvaus kannattaa siirtää tähän (tai jopa yhdistää kohdat 3.1 ja 3.2). Myös tehdyt teknologiavalinnat voivat olla osa ”sääntöjä”. Filosofian voi ajatella sisältävän järjestelmän toteutuksesta sellaiset asiat, jotka säilyvät (todennäköisesti) muuttu-mattomina koko elinkaaren ajan. Filosofia helpottaa toteuttajien keski-näistä kommunikointia ja yhdenmukaistaa suunnitteluratkaisuja järjes-telmän eri osissa. Esimerkkejä: 
   * Ohjausjärjestelmä toteutetaan mikrokontrollerissa ilman käyttö-järjestelmätukea.
   * Järjestelmä jakaantuu osiin seuraavasti: laitteisto¬abstraktio-kerros, käyttöjärjestelmäkerros ja sovellusmoduulikerros.
