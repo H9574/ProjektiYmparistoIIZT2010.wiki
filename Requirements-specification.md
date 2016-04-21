@@ -1,5 +1,3 @@
-# Document
-
 ## Requirements specification 
 
 ### Classification
@@ -8,7 +6,7 @@ Public
 
 ### Permissions
 
-Owner of this document is JAMK University of Applied Sciences and Team Hönö. 
+The owner of this document is JAMK University of Applied Sciences and Team Hönö. 
 
 
 
@@ -19,9 +17,9 @@ coming soon.
 
 ## Intro
 
-  * This document describes requirement specifications of a medical learning game
+  * This document describes requirement specifications of a medical learning game made by Team Hönö in the System Project (IIZP2010) course at JAMK Univeristy of Applied Sciences.
 
-### Userstory
+### User story
 
   * A game for nurses which teaches them drug dosage calculations, active ingredient identification, how the dosage is administered and identifying the side effects of the drugs.
   *  Makes learning easier for those who need to study for exams or for those who need motivation for studying.
@@ -109,11 +107,11 @@ There will be:
 
 ### Game
 
-  * Choose right medicine
+  * Choose the right medicine
   * Don't kill the patient
   * Medicine calculations
-  * Appearance and symbols of medicines
-  * Explanation if wrong medicine chosen
+  * The appearance and symbols of the medicines
+  * An explanation if the wrong medicine is chosen
 
 ### Scores
 
@@ -123,7 +121,7 @@ There will be:
 
 ### Database
 
-  * Has descriptions about medicines
+  * Has descriptions about the medicines
   * Update possibilities 
   * Generating questions
   * Recover passwords
@@ -131,7 +129,7 @@ There will be:
   
 ## Use Cases
 
-### Most important use cases
+### The most important use cases
 
 ![](http://student.labranet.jamk.fi/~H9574/JarjestelmaProjekti/Kayttotapaukset.PNG)
 
