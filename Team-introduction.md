@@ -13,7 +13,7 @@
 * not with us anymore
 * Needs to be loved and cared for 
 
-##He was:
+####He was:
 * Lead programmer
 
 ###Analyst/Complainer: Kalle
