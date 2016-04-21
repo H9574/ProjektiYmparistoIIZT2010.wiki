@@ -69,12 +69,12 @@ Communication, testing, risk management and deployment plan.
 ### 4.7 Checking and updating of the plans
 This will be done each Monday. 
 ### 4.8 Abort criteria of project
-We can’t have any because we have to produce some kind of game or we fail. 
+We can’t have any because we have to produce some kind of game or we fail the course. 
 ## 5 Communication and monitoring the progress
 [communication plan](communication-plan)
 We work in room 322b and we will be communicating through email, Whatsapp, Slack and Trello. Meetings and reporting will happen Monday mornings. 
 ## 6 End of the project
-### 6.1 Handing over the end product and deployment
+### 6.1 Handing over the final product and deployment
 We give our product to the customer and JAMK will take over. 
 ### 6.2 Archiving the documents
 The documents are saved in Optima. Team Hönö will not be responsible anymore. 
