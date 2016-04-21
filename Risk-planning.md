@@ -1,7 +1,7 @@
 | RISK ID |	Description | Seriousness | Responsibility | Plan |
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | a team member is sick |  V3 |  Sanna | Let the others know. Check the [communication plan](communication-plan). |
-| RIS02 | Team becomes exhausted | V1 | Everyone | Coffee, stimulants, breaks |
+| RIS02 | The team becomes exhausted | V1 | Everyone | Coffee, stimulants, breaks |
 | RIS03 | A development environment breaks | V2 | Everyone | No one throws their development environment from the sixth floor without a written permission from the project manager. |
 | RIS04 | Someone disappears | V1 | Ville, Sanna | They will be ruthlessly hunted. |
 | RIS05 | Someone breaks the database | V2 | Jesse + help | Cry. |
