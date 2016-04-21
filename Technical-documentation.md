@@ -14,7 +14,7 @@ The product's name is MedGame. The product aims to teach medical students about 
 ### 1.3		Definitions, notations and abbreviations 
 We do not have any specific terms that need any explaining.
 ### 1.4		References
-Communication plan
+[Communication plan](Communication-plan)
 https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/Communication-plan
 Instructions
 https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki/instructions
