@@ -4,14 +4,14 @@ In this document we describe project "Project Hönö” background, goals, tasks
 
 
 ### 1.1 Background and starting points 
-Team Hönö develops a game for nursing students. Project will be made in JAMK University of Applied Sciences in System Project course. 
+Team Hönö develops a game for nursing students. Project will be made in JAMK University of Applied Sciences in the System Project (IIZP2010) course. 
 
 ### 1.2 Objectives and tasks
-The objective is to create a game for nursing students, that they can use for learning drugs and drug calculations. The game will be developed mainly by the team in group rooms. The project team's task is to keep all stakeholders up to date. After each step phase report will be made which is used to inform the executive team of the progress. 
+The objective is to create a game for nursing students, which they can use for learning drugs and drug calculations. The game will be developed mainly by the team in the group rooms. The project team's task is to keep all stakeholders up to date. After each step a phase report will be made, which will be used to inform the executive team of the progress. 
  
 
 ### 1.3 Defining and interface 
-Defining requirements of the game are that game has to work in web browser and game has to be at least in English. Defining external factors are: time and availability of the project rooms. Possible interfaces could be for example instructing teachers to use the game, but this will be not be done.
+The defining requirements of the game are that game has to work in a web browser and game has to be at least in English. Defining external factors are: time and availability of the project rooms. Possible interfaces could be for example instructing teachers to use the game, but that will be not be done.
 
 
 ### 1.4 Permissions
@@ -48,7 +48,7 @@ The team is democratic. Responsibilities are described in section 2.1.
 Partitioning and phasing will be done on weekly basis because we don’t know the future. 
 
 ## 4 Quality control
-Quality control is done weekly and at the end of the project we will do a final quality check. Document standards are provided by teachers. We will be using PHP 5.X. Documentation tools are Word, Trello, Github, Slack, Mockup. For visualization we use Paint and Gimp. 
+Quality control is done weekly and at the end of the project we will do a final quality check. Document standards are provided by the teachers. We will be using PHP 5.X. Documentation tools are Word, Trello, Github, Slack, Mockup. For visualization we use Paint and Gimp. 
 
 ### 4.1 Intermediate and end result approval. 
 Accepting will done by democracy. 
