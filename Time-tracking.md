@@ -7,6 +7,8 @@
 | Making MockUp | 8.2.2016 | 1 h | Second version of MockUp with NinjaMock |
 | Drawing medical cabinet | 12.3.2016 | 2 h | Drawing pictures and buttons |
 | Programming | 21.3.2016 | 7,5 h | Coding medical calculations and questions |
+| Programming | 18.4.2016 | 6 h | Coding Javascript |
+| Programming | 23.4.2016 | 7 h | Coding Javascript, crying and cursing |
 | Total | =  | 0/100 h | Estimated total: 100 h |
 
 ## Ellinoora Aurasmaa
