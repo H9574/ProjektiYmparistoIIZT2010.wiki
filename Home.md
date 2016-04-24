@@ -2,7 +2,7 @@
 ### Projektiympäristö 2016
 ## Team Hönö
 
-Group H (Team Hönö) consists of Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala, Jesse Valjakka and Ville Koivurova.
+Group H (Team Hönö) consists of Sanna Räisänen, Ellinoora Aurasmaa, Kalle Rantala and Jesse Valjakka.
 
 [Try out our game!](https://medgame.herokuapp.com/)
 
@@ -22,4 +22,3 @@ Group H (Team Hönö) consists of Sanna Räisänen, Ellinoora Aurasmaa, Kalle Ra
 | [Requirements specification](requirements-specification) | | | | |
 | [Technical documentation](technical-documentation) | | | | |
 | [Instructions](instructions) |Ellinoora | | | |
-| [Project checklist](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
