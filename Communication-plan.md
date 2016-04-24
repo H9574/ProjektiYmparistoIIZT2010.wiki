@@ -1,6 +1,4 @@
 
-Original! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
-
 #	Project's parties
 
   1.	Group members:
