@@ -27,6 +27,7 @@
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
 | Meetings | --- | 50 h | Monday and Thursday classes |
+| Project Architecture | 20.1.2016 | 2 h | Getting to know the Productline-applications |
 | Content | ? | 3 h | Questions |
 | Total | =  | 0/100 h | Estimated total: 100 h |
 
