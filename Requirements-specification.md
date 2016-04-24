@@ -9,12 +9,6 @@ Public
 The owner of this document is JAMK University of Applied Sciences and Team Hönö. 
 
 
-
-## Contents
-
-coming soon.
-
-
 ## Intro
 
   * This document describes requirement specifications of a medical learning game made by Team Hönö in the System Project (IIZP2010) course at JAMK Univeristy of Applied Sciences.
@@ -172,7 +166,6 @@ There will be:
 ## Architecture of the software
 
 * html5 canvas
-* [Technical plan]()
 
 ### Prioritization
 
