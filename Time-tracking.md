@@ -10,7 +10,7 @@
 | Programming | 18.4.2016 | 6 h | Coding Javascript |
 | Programming | 23.4.2016 | 10 h | Coding Javascript, crying and cursing |
 | Programming and testing | 24.4.2016 | 3 h | Cursing when noticing problems with cookies, too tired, I give up |
-| Total | =  | 0/100 h | Estimated total: 100 h |
+| Total | =  | 31,5/100 h | Estimated total: 100 h |
 
 ## Ellinoora Aurasmaa
 
