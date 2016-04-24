@@ -25,42 +25,22 @@ Original! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
 #	General communication channels
 
 Team Hönö is using the following channels for communication: telephone, email, Whatsapp, Trello and naturally different kinds of verbal and written communication channels. 
-# Models used with written communication
-With project-related written communication is used:
-* The document models
-* JAMK's report model
-* Trello
-* Github
-* In some cases Whatsapp and email
- 
+
 #	Internal communication
 
 Internal communication in this context means communication inside the group. Its purpose is to convey information to everyone in the group and in this way support teamwork and help with creating the group's identity. Also inside communication is the basis for external communication.
 
-With Hönö project's internal communication is used formal and not-formal channels. The group meets on Mondays for week meeting, where the next tasks for the week are planned and the last week's tasks are checked. All documents and tasks are saved in Trello, where everyone from the group can see them and are supposed to monitor them. If something important comes up, everyone makes sure that the whole group knows this information.
+Team Hönö's internal communication is achieved through both formal and informal channels. The group meets on Mondays for the week meeting, where the next tasks for the week are planned and the last week's tasks are checked. All documents and tasks are saved in Trello, where everyone from the group can see them and are supposed to monitor them. If something important comes up, everyone makes sure that the whole group knows about it.
 
-With inside communication and outside information are used:
--	Trello
--       Github
--       Email
--       Whatsapp
--       Verbal and written communication
+#	Communication with the supervisors
 
-#	Communication with supervisors
+Communication with supervisors is accomplished through email and verbal communication on Mondays and Thursdays, when the course-related lectures are held. All important information is to be conveyed to the supervisors through these channels.
 
-Communication with supervisors are accomplished through email and verbal communication on Mondays and Thursdays, when the course-related lectures are held. All important information is to be conveyed to supervisors through these channels.
+#	Communication with the clients
 
-#	Communication with clients
-
-Communication with clients takes place through the supervisors or by email or by verbal communication in meetings with them.
+Communication with the clients takes place through the supervisors, by email or by verbal communication during meetings with them.
 
 #       External communication
 
+Communication with external parties is done at Team Hönö's own discretion.
 
-
-Viestinnässä ulkopuolisten kanssa käytetään projektiryhmäläisten omaa harkintaa.  Osalle ulkopuolisista sidosryhmistä (muut projektit, osa laitoksen henkilökunnasta) on mahdollisuus viestiä [LN keskustelutietokannan] avulla. Lisäksi ulkopuolisille sidosryhmille on tarjolla informaatiota X projektin www sivustossa.
-
-
-#	Viestinnän seuranta ja arviointi
-
-Viestinnän onnistumista arvioidaan projektin aikana jatkuvasti ja erityisesti viikko- ja ohjaajapalavereissä sekä viestintäopintojen yhteydessä.  Mahdollisiin epäkohtiin puututaan välittömästi ja viestintäsuunnitelmaa muutetaan tarpeen niin vaatiessa.
