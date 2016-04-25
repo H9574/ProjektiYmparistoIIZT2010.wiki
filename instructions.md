@@ -4,11 +4,11 @@
 
 ##Introduction
 
-MedGame is made by TeamHönö. MedGame is made in JAMK’s system project course.  MedGame is designed for nursing students. Objective of this game is to teach drug and drug calculation for nursing and medical students. 
+MedGame is made by Team in JAMK’s System Project course. Its objective is to teach drug and drug calculation for nursing and medical students. 
 
 ##About Team Hönö
 
-There are four students of JAMK in project organization.
+There are four students of JAMK in the project organization.
 
 * Sanna Räisänen – Project manager/programmer
 * Jesse Valjakka – Database/programmer
@@ -28,37 +28,32 @@ There are four students of JAMK in project organization.
 
 ##System requirements 
 
-There are no specific system requirements for the MedGame. Only thing that is needed is web browser that supports HTML 5. Cookies must be on! 
+MedGame requires a HTML5-supporting web browser with cookies enabled.
 
 ##How to get started?
   
-Here is how to make log in step by step:
-List of usernames and passwords. 
+Log in using one of the following username/password combinations:
 
 Username	Password
 oppilas	          abc
 opettaja	  123
 tutor	          xyz
 
-
-
-1. Enter username and password.
-2. Play the game!
-
 ![](http://student.labranet.jamk.fi/~H9571/Kuvatmedgame/login.PNG)
-
-##What if I forget my password?
-You can find passwords in this manual. 
-
+ 
 ##How to play
 
 1.	Read the question.
-2.	Enter your answer to the textbox or pick the right ball. 
-3.	Get bad or good ending. 
+2.	Enter your answer in the textbox or pick the right ball representing a drug. 
+3.	Get the bad or the good ending. 
 4.	Press play again.
 
 ![](http://student.labranet.jamk.fi/~H9571/Kuvatmedgame/kysymys.PNG)
 ![](http://student.labranet.jamk.fi/~H9571/Kuvatmedgame/HAPPEh.PNG)
+
+##Known bugs
+
+The game currently always gives the bad ending when you choose a drug with a two-part name, regardless of whether the answer is correct.
 
 ##Technical support
 
