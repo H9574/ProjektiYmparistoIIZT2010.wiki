@@ -1,5 +1,5 @@
 # Main Timetable
-
+[downloadable Excel-timetable](https://github.com/H9574/ProjektiYmparistoIIZT2010/blob/master/L%C3%A4sn%C3%A4olov2.xlsx)
 
 
 # Individual timetables
