@@ -51,11 +51,14 @@
 | Name | Date | Time | Tasks |
 |:----:|:----:|:----:|:----:|
 | Meetings | --- | 49 h | Monday and Thursday classes |
+| Trello and stuff | ??? | 2h | Making trello and seeking information|
 | Finding information | 13.3.2016 | 3 h | Finding information about medicines brand names and sound effect legality |
-| Programming | 21.3.2016 | 2,5 h | Making regular expressions and writing email |
+| Helping| ??? | 3h | Helping stuff with Sanna |
+| Programming | 21.3.2016 | 3 h | Making regular expressions and writing email |
 | User manual | 8.4.2016 | 3h | Writing user manual with Pertti the pony |
 | User manual | 10.4.2016 | 1h | Writing user manual |
-| Total | =  | 58,5/100 h | Estimated total: 100 h |
+| User manual | 25.4.2016 | 2h | Writing more user manual  |
+| Total | =  | 66/100 h | Estimated total: 100 h |
 
 ## Kalle Rantala
 
