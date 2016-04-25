@@ -4,7 +4,7 @@
 
 ##Introduction
 
-MedGame is made by Team in JAMK’s System Project course. Its objective is to teach drug and drug calculation for nursing and medical students. 
+MedGame is made by Team in JAMK’s System Project course. Its objective is to teach drugs and drug calculation for nursing and medical students. 
 
 ##About Team Hönö
 
@@ -34,10 +34,13 @@ MedGame requires a HTML5-supporting web browser with cookies enabled.
   
 Log in using one of the following username/password combinations:
 
-Username	Password
-oppilas	          abc
-opettaja	  123
-tutor	          xyz
+Username/Password
+
+oppilas/abc
+
+opettaja/123
+
+tutor/xyz
 
 ![](http://student.labranet.jamk.fi/~H9571/Kuvatmedgame/login.PNG)
  
