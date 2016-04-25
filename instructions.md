@@ -1,5 +1,7 @@
 #User Manual
 
+![](http://student.labranet.jamk.fi/~H9571/Kuvatmedgame/j%C3%A4b%C3%A4.PNG)
+
 ##Introduction
 
 MedGame is made by TeamHönö. MedGame is made in JAMK’s system project course.  MedGame is designed for nursing students. Objective of this game is to teach drug and drug calculation for nursing and medical students. 
@@ -26,26 +28,40 @@ There are four students of JAMK in project organization.
 
 ##System requirements 
 
-There are no specific system requirements for the MedGame. Only thing that is needed is web browser. 
+There are no specific system requirements for the MedGame. Only thing that is needed is web browser that supports HTML 5. Cookies must be on! 
 
 ##How to get started?
+  
+Here is how to make log in step by step:
+List of usernames and passwords. 
 
-At the beginning you will have to make a profile. You can use your JAMK email as username only.  return it.  
-Here is how to make profile step by step:
+Username	Password
+oppilas	          abc
+opettaja	  123
+tutor	          xyz
 
-1.	
 
-TÄHÄN JOTAI HELVETIN ISOJA KUVIA JA PUNASIA NUOLIA SIT VALMIISTA HOMMASTA TY
+
+1. Enter username and password.
+2. Play the game!
+
+![](http://student.labranet.jamk.fi/~H9571/Kuvatmedgame/login.PNG)
 
 ##What if I forget my password?
-
-
-##About your profile
+You can find passwords in this manual. 
 
 ##How to play
 
-After you made profile you  can start playing. Here is instructions step by step.
-Tähän SS kuvia valmiista pelistä. Elli muokkaa ne sopivaksi. 
+1.	Read the question.
+2.	Enter your answer to the textbox or pick the right ball. 
+3.	Get bad or good ending. 
+4.	Press play again.
+
+![](http://student.labranet.jamk.fi/~H9571/Kuvatmedgame/kysymys.PNG)
+![](http://student.labranet.jamk.fi/~H9571/Kuvatmedgame/HAPPEh.PNG)
 
 ##Technical support
-Tähän jonkun halukkaan sähköposti tai mieskolaisen tai jtn sinne päi. 
+
+Project manager and main programmer. 
+h9574@student.jamk.fi
+
