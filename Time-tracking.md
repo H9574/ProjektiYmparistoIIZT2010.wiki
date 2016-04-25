@@ -1,6 +1,35 @@
 # Main Timetable
 [downloadable Excel-timetable](https://github.com/H9574/ProjektiYmparistoIIZT2010/blob/master/L%C3%A4sn%C3%A4olov2.xlsx)
 
+| Date | Sanna | Ville | Elli | Kalle | Jesse |
+|:----:|:----:|:----:|:----:|:----:|:----:|
+|11.1.| x | x | x | x | x |
+|14.1.| x | x | x | x | x |
+|18.1.| x | x | x | x | x |
+|21.1.| x | x | x | x | x |
+|25.1.| x | x | x | x | x |
+|28.1.| x | x | x | x | x |
+|1.2.| x | x |  | x | x |
+|4.2.| x |  |  | x | x |
+|8.2.| x |  |  | x | x |
+|11.2.| x | x |  | x | x |
+|15.2.| x | x | x | x | x |
+|18.2.| x | x | x | x | x |
+|22.2.| x |  | x | x | x |
+|25.2.| x | x |  | x | x |
+|7.3.| x | x | x | x | x |
+|10.3.| x | x | x | x | x |
+|14.3.| x |  |  | x | x |
+|17.3.| x |  | x | x | x |
+|21.3.| x | x | x | x | x |
+|29.3.| x | x | x | x | x |
+|31.3.| x | x | x | x | x |
+|11.4.| x | x | x | x | x |
+|14.4.| x | x | x | x | x |
+|18.4.| x | x | x | x | x |
+|21.4.| x | x | x | x | x |
+|25.4.| x | x | x | x | x |
+|25.4.| x | x | x | x | x |
 
 # Individual timetables
 ## Sanna Räisänen
